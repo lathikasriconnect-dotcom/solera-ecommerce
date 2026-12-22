@@ -1,0 +1,6 @@
+{
+  "name": "SOLÉRA — Scent Your Moments",
+  "description": "Luxury handcrafted scented candles, home fragrance, gifting, and scent discovery storefront with full customer and admin workflows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

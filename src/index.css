@@ -1,0 +1,548 @@
+@import "tailwindcss";
+
+@theme {
+  /* SOLÉRA Burgundy · Musk · Lemon Luxury Editorial Palette */
+  --color-burgundy: #5c1d2e;
+  --color-burgundy-deep: #3e121f;
+  --color-burgundy-soft: #7b2d41;
+  --color-burgundy-mist: #ede0e1;
+
+  --color-musk-canvas: #f4ece4;
+  --color-musk-soft: #faf5f0;
+  --color-musk: #cbb5a4;
+  --color-musk-border: #dfcfc1;
+  --color-musk-deep: #7f6759;
+
+  --color-lemon: #e8d47c;
+  --color-lemon-soft: #fbf5da;
+  --color-lemon-deep: #85701c;
+
+  /* Backward-compatible semantic aliases mapping existing classes cleanly */
+  --color-ivory: #f4ece4;
+  --color-ivory-soft: #faf5f0;
+  --color-champagne: #cbb5a4;
+  --color-espresso: #5c1d2e;
+  --color-espresso-light: #7b2d41;
+  --color-taupe: #a99080;
+  --color-taupe-dark: #7f6759;
+  --color-olive: #85701c;
+  --color-olive-dark: #6b5913;
+
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: #f4ece4;
+    color: #5c1d2e;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-editorial {
+    font-family: var(--font-serif);
+    text-wrap: balance;
+  }
+
+  button,
+  a,
+  input,
+  select,
+  textarea {
+    outline-color: #e8d47c;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* ===========================
+   Core Entrance & Transitions
+   =========================== */
+
+@keyframes soleraFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes soleraFadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes soleraStepSlide {
+  from {
+    opacity: 0;
+    transform: translateX(22px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.animate-fade-up {
+  animation: soleraFadeUp 0.7s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-fade-in {
+  animation: soleraFadeIn 0.35s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.step-slide-in {
+  animation: soleraStepSlide 0.42s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.delay-100 {
+  animation-delay: 100ms;
+}
+
+.delay-200 {
+  animation-delay: 200ms;
+}
+
+/* Scroll reveal */
+.reveal-base {
+  opacity: 0;
+  transform: translateY(20px);
+  transition:
+    opacity 0.65s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: opacity, transform;
+}
+
+.reveal-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ===========================
+   Continuous Marquee Banner
+   =========================== */
+
+@keyframes soleraMarquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: soleraMarquee 32s linear infinite;
+}
+
+.marquee-wrapper:hover .marquee-track {
+  animation-play-state: paused;
+}
+
+/* ===========================
+   Button Squeeze Micro-Interaction
+   =========================== */
+
+.btn-squeeze {
+  transition:
+    transform 150ms cubic-bezier(0.16, 1, 0.3, 1),
+    background-color 200ms ease,
+    border-color 200ms ease,
+    color 200ms ease,
+    box-shadow 200ms ease;
+}
+
+.btn-squeeze:active:not(:disabled) {
+  transform: scale(0.96);
+}
+
+/* ===========================
+   Loading Shimmer Effect
+   =========================== */
+
+@keyframes soleraShimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.shimmer-bg {
+  background: linear-gradient(
+    90deg,
+    #ebe0d5 20%,
+    #fbf5da 50%,
+    #ebe0d5 80%
+  );
+  background-size: 200% 100%;
+  animation: soleraShimmer 1.6s ease-in-out infinite;
+}
+
+/* ===========================
+   Wishlist Heart Fill & Pop
+   =========================== */
+
+@keyframes soleraHeartPop {
+  0% {
+    transform: scale(1);
+  }
+  35% {
+    transform: scale(1.28);
+  }
+  65% {
+    transform: scale(0.92);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.heart-pop {
+  animation: soleraHeartPop 380ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* ===========================
+   Success Tick SVG Draw
+   =========================== */
+
+@keyframes soleraTickCircle {
+  from {
+    stroke-dashoffset: 100;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes soleraTickCheck {
+  from {
+    stroke-dashoffset: 36;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.tick-circle {
+  stroke-dasharray: 100;
+  animation: soleraTickCircle 0.45s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.tick-check {
+  stroke-dasharray: 36;
+  animation: soleraTickCheck 0.32s cubic-bezier(0.16, 1, 0.3, 1) 0.2s both;
+}
+
+/* ===========================
+   Floating Candle Ambient Loop
+   =========================== */
+
+@keyframes soleraCandlePan {
+  0% {
+    transform: scale(1) translateY(0%);
+  }
+  50% {
+    transform: scale(1.07) translateY(-1.5%);
+  }
+  100% {
+    transform: scale(1) translateY(0%);
+  }
+}
+
+@keyframes soleraFlameFlicker {
+  0%, 100% {
+    opacity: 0.32;
+    transform: scale(1);
+  }
+  30% {
+    opacity: 0.52;
+    transform: scale(1.08);
+  }
+  60% {
+    opacity: 0.28;
+    transform: scale(0.96);
+  }
+  80% {
+    opacity: 0.46;
+    transform: scale(1.04);
+  }
+}
+
+.candle-ken-burns {
+  animation: soleraCandlePan 11s ease-in-out infinite;
+}
+
+.candle-glow-pulse {
+  animation: soleraFlameFlicker 3.4s ease-in-out infinite;
+}
+
+/* Subtle custom scrollbar for horizontal review strip */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* ===========================
+   Editorial Blur Reveal & Aura
+   =========================== */
+
+@keyframes soleraBlurReveal {
+  from {
+    opacity: 0;
+    filter: blur(8px);
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    filter: blur(0px);
+    transform: translateY(0);
+  }
+}
+
+.blur-reveal-word {
+  display: inline-block;
+  opacity: 0;
+  filter: blur(8px);
+  transform: translateY(14px);
+  will-change: opacity, filter, transform;
+}
+
+.blur-reveal-word.is-visible {
+  animation: soleraBlurReveal 0.72s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes soleraAuraDrift {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(18px, -14px, 0) scale(1.06);
+  }
+}
+
+@keyframes soleraAuraDriftAlt {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1.02);
+  }
+  50% {
+    transform: translate3d(-16px, 16px, 0) scale(0.95);
+  }
+}
+
+.aura-drift {
+  animation: soleraAuraDrift 16s ease-in-out infinite;
+}
+
+.aura-drift-alt {
+  animation: soleraAuraDriftAlt 20s ease-in-out infinite;
+}
+
+/* Delicate scrapbook masking-tape strip */
+.mood-tape {
+  background: linear-gradient(
+    90deg,
+    rgba(251, 245, 218, 0.72) 0%,
+    rgba(232, 212, 124, 0.36) 50%,
+    rgba(251, 245, 218, 0.68) 100%
+  );
+  border-left: 1px dashed rgba(133, 112, 28, 0.2);
+  border-right: 1px dashed rgba(133, 112, 28, 0.2);
+  box-shadow: 0 2px 6px rgba(92, 29, 46, 0.08);
+  backdrop-filter: blur(2px);
+}
+
+/* Subtle paper grain backdrop for mood-board surfaces */
+.paper-grain {
+  background-image: radial-gradient(rgba(92, 29, 46, 0.045) 0.7px, transparent 0.7px);
+  background-size: 14px 14px;
+}
+
+.paper-grain-dark {
+  background-image: radial-gradient(rgba(232, 212, 124, 0.065) 0.75px, transparent 0.75px);
+  background-size: 16px 16px;
+}
+
+/* Reverse ticker for expressive lemon editorial band */
+@keyframes soleraMarqueeReverse {
+  0% {
+    transform: translateX(-50%);
+  }
+  100% {
+    transform: translateX(0%);
+  }
+}
+
+.marquee-track-slow {
+  display: flex;
+  width: max-content;
+  animation: soleraMarquee 44s linear infinite;
+}
+
+.marquee-track-reverse {
+  display: flex;
+  width: max-content;
+  animation: soleraMarqueeReverse 42s linear infinite;
+}
+
+.marquee-wrapper:hover .marquee-track-slow,
+.marquee-wrapper:hover .marquee-track-reverse {
+  animation-play-state: paused;
+}
+
+/* Gentle floating decorative drift */
+@keyframes soleraFloatSlow {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-9px) rotate(1.8deg);
+  }
+}
+
+@keyframes soleraFloatSlowAlt {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(8px) rotate(-2deg);
+  }
+}
+
+.float-slow {
+  animation: soleraFloatSlow 7.5s ease-in-out infinite;
+}
+
+.float-slow-alt {
+  animation: soleraFloatSlowAlt 9s ease-in-out infinite;
+}
+
+/* Shopping bag bounce on item increment */
+@keyframes soleraBagBounce {
+  0% {
+    transform: scale(1);
+  }
+  30% {
+    transform: scale(1.22) rotate(-6deg);
+  }
+  60% {
+    transform: scale(0.94) rotate(4deg);
+  }
+  100% {
+    transform: scale(1) rotate(0deg);
+  }
+}
+
+.bag-bounce {
+  animation: soleraBagBounce 420ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Smooth page enter transition */
+@keyframes soleraPageEnter {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.page-enter {
+  animation: soleraPageEnter 0.48s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+/* Subtle postage stamp edge framing for mood-board stickers */
+.postage-frame {
+  background-color: #fbf5da;
+  padding: 5px;
+  border: 1px dashed rgba(92, 29, 46, 0.3);
+  box-shadow: 0 6px 18px rgba(92, 29, 46, 0.12);
+}
+
+/* Wax seal decorative disk */
+.wax-seal-disk {
+  box-shadow:
+    inset 0 2px 4px rgba(251, 245, 218, 0.32),
+    inset 0 -3px 6px rgba(32, 8, 15, 0.45),
+    0 8px 18px rgba(62, 18, 31, 0.25);
+}
+
+/* Animated scent-finder flame loading pulse */
+@keyframes soleraFlameSway {
+  0%, 100% {
+    transform: scaleY(1) rotate(-3deg);
+    opacity: 0.9;
+  }
+  50% {
+    transform: scaleY(1.14) rotate(3deg);
+    opacity: 1;
+  }
+}
+
+.flame-sway {
+  transform-origin: bottom center;
+  animation: soleraFlameSway 1.1s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-fade-up,
+  .animate-fade-in,
+  .step-slide-in,
+  .marquee-track,
+  .marquee-track-slow,
+  .marquee-track-reverse,
+  .shimmer-bg,
+  .heart-pop,
+  .tick-circle,
+  .tick-check,
+  .candle-ken-burns,
+  .candle-glow-pulse,
+  .aura-drift,
+  .aura-drift-alt,
+  .float-slow,
+  .float-slow-alt,
+  .bag-bounce,
+  .page-enter,
+  .flame-sway,
+  .blur-reveal-word.is-visible {
+    animation: none !important;
+  }
+  .blur-reveal-word {
+    opacity: 1 !important;
+    filter: none !important;
+    transform: none !important;
+  }
+  .reveal-base {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+  .btn-squeeze:active:not(:disabled) {
+    transform: none;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}

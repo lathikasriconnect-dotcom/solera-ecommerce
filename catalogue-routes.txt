@@ -1,0 +1,260 @@
+﻿});
+
+app.get('/api/bootstrap', (req, res) => {
+  const db = loadDb();
+  const { user } = getAuthenticatedUser(req);
+  const publicSettings = {
+    ...db.settings,
+    razorpay_configured: Boolean(
+      process.env.RAZORPAY_KEY_ID && process.env.RAZORPAY_KEY_SECRET
+    ),
+    razorpay_key_id: process.env.RAZORPAY_KEY_ID || null,
+  };
+  res.json({
+    settings: publicSettings,
+    categories: db.categories.filter((c) => c.active),
+    collections: db.collections.filter((c) => c.active),
+    admin_setup_required: !hasAdminConfigured(db),
+    user: user ? sanitizeUser(user) : null,
+  });
+});
+
+app.get('/api/products', (req, res) => {
+  const db = loadDb();
+  let items = db.products
+    .filter((p) => p.active)
+    .map((p) => enrichProduct(db, p));
+
+  const q = String(req.query.q || '').trim().toLowerCase();
+  const family = String(req.query.family || '').trim().toLowerCase();
+  const mood = String(req.query.mood || '').trim().toLowerCase();
+  const collectionSlug = String(req.query.collection || '').trim().toLowerCase();
+  const categorySlug = String(req.query.category || '').trim().toLowerCase();
+  const size = String(req.query.size || '').trim().toLowerCase();
+  const availability = String(req.query.availability || '').trim().toLowerCase();
+  const minPrice = Number(req.query.minPrice);
+  const maxPrice = Number(req.query.maxPrice);
+  const minRating = Number(req.query.minRating);
+  const featured = req.query.featured === 'true';
+  const bestseller = req.query.bestseller === 'true';
+  const sort = String(req.query.sort || 'featured');
+
+  if (q) {
+    items = items.filter((p) =>
+      [
+        p.name,
+        p.short_description,
+        p.description,
+        p.fragrance_family,
+        p.top_notes,
+        p.middle_notes,
+        p.base_notes,
+        ...(p.moods || []),
+      ]
+        .join(' ')
+        .toLowerCase()
+        .includes(q)
+    );
+  }
+  if (family) {
+    items = items.filter(
+      (p) => String(p.fragrance_family).toLowerCase() === family
+    );
+  }
+  if (mood) {
+    items = items.filter((p) =>
+      (p.moods || []).some((m: string) => m.toLowerCase() === mood)
+    );
+  }
+  if (collectionSlug) {
+    const col = db.collections.find((c) => c.slug.toLowerCase() === collectionSlug);
+    if (col) {
+      items = items.filter((p) => (p.collection_ids || []).includes(col.id));
+    } else {
+      items = [];
+    }
+  }
+  if (categorySlug) {
+    const cat = db.categories.find((c) => c.slug.toLowerCase() === categorySlug);
+    if (cat) {
+      items = items.filter((p) => p.category_id === cat.id);
+    }
+  }
+  if (size) {
+    items = items.filter((p) =>
+      (p.variants || []).some(
+        (v: any) => v.active && String(v.size).toLowerCase() === size
+      )
+    );
+  }
+  if (availability === 'in-stock') {
+    items = items.filter((p) =>
+      (p.variants || []).some((v: any) => v.active && v.stock_quantity > 0)
+    );
+  }
+  if (Number.isFinite(minPrice) && minPrice > 0) {
+    items = items.filter((p) => Number(p.price) >= minPrice);
+  }
+  if (Number.isFinite(maxPrice) && maxPrice > 0) {
+    items = items.filter((p) => Number(p.price) <= maxPrice);
+  }
+  if (Number.isFinite(minRating) && minRating > 0) {
+    items = items.filter((p) => Number(p.average_rating) >= minRating);
+  }
+  if (featured) {
+    items = items.filter((p) => p.featured);
+  }
+  if (bestseller) {
+    items = items.filter((p) => p.bestseller);
+  }
+
+  switch (sort) {
+    case 'price-asc':
+      items.sort((a, b) => Number(a.price) - Number(b.price));
+      break;
+    case 'price-desc':
+      items.sort((a, b) => Number(b.price) - Number(a.price));
+      break;
+    case 'newest':
+      items.sort(
+        (a, b) =>
+          new Date(b.created_at).getTime() - new Date(a.created_at).getTime()
+      );
+      break;
+    case 'rating':
+      items.sort(
+        (a, b) => Number(b.average_rating) - Number(a.average_rating)
+      );
+      break;
+    default:
+      items.sort(
+        (a, b) =>
+          Number(b.featured) - Number(a.featured) ||
+          Number(b.bestseller) - Number(a.bestseller)
+      );
+      break;
+  }
+
+  res.json({ products: items, total: items.length });
+});
+
+app.get('/api/products/:slug', (req, res) => {
+  const db = loadDb();
+  const product = db.products.find(
+    (p) => p.slug === req.params.slug && p.active
+  );
+  if (!product) {
+    res.status(404).json({ error: 'Candle not found.' });
+    return;
+  }
+  const enriched = enrichProduct(db, product);
+  const reviews = db.reviews
+    .filter((r) => r.product_id === product.id && r.approved)
+    .sort(
+      (a, b) =>
+        new Date(b.created_at).getTime() - new Date(a.created_at).getTime()
+    );
+  const related = db.products
+    .filter(
+      (p) =>
+        p.active &&
+        p.id !== product.id &&
+        (p.fragrance_family === product.fragrance_family ||
+          (p.collection_ids || []).some((id: string) =>
+            (product.collection_ids || []).includes(id)
+          ))
+    )
+    .slice(0, 4)
+    .map((p) => enrichProduct(db, p));
+
+  res.json({ product: enriched, reviews, related });
+});
+
+app.get('/api/collections', (_req, res) => {
+  const db = loadDb();
+  const collections = db.collections
+    .filter((c) => c.active)
+    .map((col) => ({
+      ...col,
+      product_count: db.products.filter(
+        (p) => p.active && (p.collection_ids || []).includes(col.id)
+      ).length,
+    }));
+  res.json({ collections });
+});
+
+app.get('/api/collections/:slug', (req, res) => {
+  const db = loadDb();
+  const collection = db.collections.find(
+    (c) => c.slug === req.params.slug && c.active
+  );
+  if (!collection) {
+    res.status(404).json({ error: 'Collection not found.' });
+    return;
+  }
+  const products = db.products
+    .filter((p) => p.active && (p.collection_ids || []).includes(collection.id))
+    .map((p) => enrichProduct(db, p));
+  res.json({ collection, products });
+});
+
+app.get('/api/reviews/featured', (_req, res) => {
+  const db = loadDb();
+  const reviews = db.reviews
+    .filter((r) => r.approved)
+    .sort(
+      (a, b) =>
+        new Date(b.created_at).getTime() - new Date(a.created_at).getTime()
+    )
+    .slice(0, 6)
+    .map((r) => {
+      const prod = db.products.find((p) => p.id === r.product_id);
+      return {
+        ...r,
+        product_name: prod?.name || 'SOLÃ‰RA Candle',
+        product_slug: prod?.slug || '',
+      };
+    });
+  res.json({ reviews });
+});
+
+// Newsletter
+app.post('/api/newsletter', (req, res) => {
+  const parsed = z
+    .object({ email: z.string().trim().email('Please enter a valid email address.') })
+    .safeParse(req.body);
+  if (!parsed.success) {
+    res.status(400).json({ error: parsed.error.issues[0]?.message || 'Invalid email.' });
+    return;
+  }
+  const db = loadDb();
+  const email = parsed.data.email.toLowerCase();
+  const existing = db.newsletter_subscribers.find((s) => s.email === email);
+  if (existing) {
+    existing.active = true;
+  } else {
+    db.newsletter_subscribers.push({
+      id: `sub-${crypto.randomUUID()}`,
+      email,
+      subscribed_at: new Date().toISOString(),
+      active: true,
+    });
+  }
+  saveDb(db);
+  res.json({ ok: true, message: 'Thank you for joining the SOLÃ‰RA journal.' });
+});
+
+// Contact form
+app.post('/api/contact', (req, res) => {
+  const parsed = z
+    .object({
+      name: z.string().trim().min(2),
+      email: z.string().trim().email(),
+      subject: z.string().trim().min(2),
+      message: z.string().trim().min(10),
+    })
+    .safeParse(req.body);
+  if (!parsed.success) {
+    res.status(400).json({ error: 'Please complete all fields with valid details.' });
+    return;
+  }

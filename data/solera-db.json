@@ -1,0 +1,2390 @@
+{
+  "users": [],
+  "sessions": [],
+  "categories": [
+    {
+      "id": "cat-floral",
+      "name": "Floral",
+      "slug": "floral",
+      "description": "Soft botanical petals, wild jasmine, and sunlit rose infusions.",
+      "image_url": "/src/assets/images/solera_floral_candle_1797888536832.jpg",
+      "active": true
+    },
+    {
+      "id": "cat-woody",
+      "name": "Woody",
+      "slug": "woody",
+      "description": "Grounding cedar, Mysore sandalwood, vetiver, and smoked resin.",
+      "image_url": "/src/assets/images/solera_woody_candle_1797888535756.jpg",
+      "active": true
+    },
+    {
+      "id": "cat-fresh",
+      "name": "Fresh",
+      "slug": "fresh",
+      "description": "Crisp eucalyptus, white tea, crushed sage, and linen airiness.",
+      "image_url": "/src/assets/images/solera_fresh_botanical_1797888537589.jpg",
+      "active": true
+    },
+    {
+      "id": "cat-gourmand",
+      "name": "Gourmand",
+      "slug": "gourmand",
+      "description": "Madagascar vanilla, toasted tonka, roasted fig, and warm spice.",
+      "image_url": "/src/assets/images/solera_gourmand_citrus_1797888537401.jpg",
+      "active": true
+    },
+    {
+      "id": "cat-citrus",
+      "name": "Citrus",
+      "slug": "citrus",
+      "description": "Calabrian bergamot, blood orange peel, neroli, and yuzu zest.",
+      "image_url": "/src/assets/images/solera_gourmand_citrus_1797888537401.jpg",
+      "active": true
+    },
+    {
+      "id": "cat-relaxation",
+      "name": "Relaxation",
+      "slug": "relaxation",
+      "description": "Calming lavender, chamomile, palo santo, and quiet evening warmth.",
+      "image_url": "/src/assets/images/solera_floral_candle_1797888536832.jpg",
+      "active": true
+    },
+    {
+      "id": "cat-seasonal",
+      "name": "Seasonal",
+      "slug": "seasonal",
+      "description": "Limited pours inspired by monsoon rain, winter hearth, and summer orchards.",
+      "image_url": "/src/assets/images/solera_woody_candle_1797888535756.jpg",
+      "active": true
+    },
+    {
+      "id": "cat-gifts",
+      "name": "Gift Sets",
+      "slug": "gift-sets",
+      "description": "Curated linen-bound discovery coffrets and keepsake accessories.",
+      "image_url": "/src/assets/images/solera_gift_set_editorial_1797888537333.jpg",
+      "active": true
+    }
+  ],
+  "collections": [
+    {
+      "id": "col-everyday",
+      "name": "The Everyday Ritual",
+      "slug": "the-everyday-ritual",
+      "subtitle": "Balanced botanical pours for sunlit mornings and unhurried afternoons.",
+      "description": "Clean, uplifting scents crafted to become the quiet signature of your living space.",
+      "image_url": "/src/assets/images/solera_gourmand_citrus_1797888537401.jpg",
+      "featured": true,
+      "active": true
+    },
+    {
+      "id": "col-calm",
+      "name": "Calm & Comfort",
+      "slug": "calm-and-comfort",
+      "subtitle": "Restorative compositions for reading corners and late evenings.",
+      "description": "Velvety florals, pale woods, and herbal infusions designed to soften the pace of your day.",
+      "image_url": "/src/assets/images/solera_floral_candle_1797888536832.jpg",
+      "featured": true,
+      "active": true
+    },
+    {
+      "id": "col-evening",
+      "name": "The Evening Edit",
+      "slug": "the-evening-edit",
+      "subtitle": "Smoked amber, dark cedar, and spiced resin after dusk.",
+      "description": "Intimate, complex fragrance profiles poured into heavy smoked glass tumblers.",
+      "image_url": "/src/assets/images/solera_woody_candle_1797888535756.jpg",
+      "featured": true,
+      "active": true
+    },
+    {
+      "id": "col-botanical",
+      "name": "Botanical Escape",
+      "slug": "botanical-escape",
+      "subtitle": "Verdant herbs, crushed leaves, and misty garden greens.",
+      "description": "Inspired by sunlit greenhouses and dew-drenched eucalyptus groves.",
+      "image_url": "/src/assets/images/solera_fresh_botanical_1797888537589.jpg",
+      "featured": true,
+      "active": true
+    },
+    {
+      "id": "col-gifting",
+      "name": "Gifting Moments",
+      "slug": "gifting-moments",
+      "subtitle": "Linen-wrapped trios and heirloom brass care pieces.",
+      "description": "Thoughtfully presented gift sets tied with taupe grosgrain ribbon for meaningful occasions.",
+      "image_url": "/src/assets/images/solera_gift_set_editorial_1797888537333.jpg",
+      "featured": true,
+      "active": true
+    },
+    {
+      "id": "col-floral",
+      "name": "Floral",
+      "slug": "floral",
+      "subtitle": "Garden petals and white blossoms.",
+      "description": "An intimate study of Damask rose, jasmine sambac, and orange blossom.",
+      "image_url": "/src/assets/images/solera_floral_candle_1797888536832.jpg",
+      "featured": false,
+      "active": true
+    },
+    {
+      "id": "col-woody",
+      "name": "Woody",
+      "slug": "woody",
+      "subtitle": "Cedar, sandalwood, and smoked bark.",
+      "description": "Dry, resonant timbers layered with warm amber and earthy vetiver.",
+      "image_url": "/src/assets/images/solera_woody_candle_1797888535756.jpg",
+      "featured": false,
+      "active": true
+    },
+    {
+      "id": "col-citrus",
+      "name": "Citrus",
+      "slug": "citrus",
+      "subtitle": "Bright orchard zest and neroli.",
+      "description": "Sun-warmed peel oils balanced with subtle herbal depth.",
+      "image_url": "/src/assets/images/solera_gourmand_citrus_1797888537401.jpg",
+      "featured": false,
+      "active": true
+    }
+  ],
+  "products": [
+    {
+      "id": "prod-01",
+      "category_id": "cat-floral",
+      "name": "Velvet Rose & Peony",
+      "slug": "velvet-rose-peony",
+      "short_description": "Freshly clipped Damask rose over pale white musk.",
+      "description": "A quiet floral composition inspired by early morning flower markets. Crisp pear blossom opens into soft Damask rose and silky peony, anchored by cashmere wood and clean skin musk.",
+      "price": 1650,
+      "compare_at_price": 1950,
+      "fragrance_family": "Floral",
+      "top_notes": "Pear Blossom, Pink Pepper",
+      "middle_notes": "Damask Rose, White Peony",
+      "base_notes": "Cashmere Wood, Soft Musk",
+      "wax_type": "100% Natural Soy & Coconut Wax Blend",
+      "wick_type": "Unbleached Braided Cotton Wick",
+      "burn_time": "45–50 hrs",
+      "intensity": "Balanced",
+      "moods": [
+        "Romance",
+        "Relax",
+        "Unwind"
+      ],
+      "occasion": [
+        "Morning",
+        "Evening"
+      ],
+      "featured": true,
+      "bestseller": true,
+      "active": true,
+      "seo_title": "Velvet Rose & Peony — SOLÉRA Luxury Scented Candle",
+      "seo_description": "Freshly clipped Damask rose over pale white musk.",
+      "created_at": "2026-12-22T08:29:09.698Z",
+      "updated_at": "2026-12-22T08:29:09.698Z",
+      "collection_ids": [
+        "col-calm",
+        "col-floral",
+        "col-everyday"
+      ],
+      "variants": [
+        {
+          "id": "prod-01-var-100",
+          "product_id": "prod-01",
+          "variant_name": "Petite Votive (100 g)",
+          "size": "100 g",
+          "sku": "SLR-VRP-100",
+          "price": 1020,
+          "stock_quantity": 34,
+          "active": true
+        },
+        {
+          "id": "prod-01-var-200",
+          "product_id": "prod-01",
+          "variant_name": "Signature Jar (200 g)",
+          "size": "200 g",
+          "sku": "SLR-VRP-200",
+          "price": 1650,
+          "stock_quantity": 28,
+          "active": true
+        },
+        {
+          "id": "prod-01-var-300",
+          "product_id": "prod-01",
+          "variant_name": "Atelier Vessel (300 g)",
+          "size": "300 g",
+          "sku": "SLR-VRP-300",
+          "price": 2340,
+          "stock_quantity": 15,
+          "active": true
+        }
+      ],
+      "images": [
+        {
+          "id": "prod-01-img-1",
+          "product_id": "prod-01",
+          "image_url": "/src/assets/images/solera_floral_candle_1797888536832.jpg",
+          "alt_text": "Velvet Rose & Peony handcrafted scented candle by SOLÉRA",
+          "display_order": 1,
+          "focal_point": "center"
+        },
+        {
+          "id": "prod-01-img-2",
+          "product_id": "prod-01",
+          "image_url": "/src/assets/images/solera_hero_editorial_1797888536382.jpg",
+          "alt_text": "Velvet Rose & Peony studio lifestyle view",
+          "display_order": 2,
+          "focal_point": "center"
+        }
+      ]
+    },
+    {
+      "id": "prod-02",
+      "category_id": "cat-woody",
+      "name": "Smoked Cedar & Vetiver",
+      "slug": "smoked-cedar-vetiver",
+      "short_description": "Dry Atlas cedarwood softened by earthy vetiver root.",
+      "description": "Poured in heavy smoked glass, this architectural wood scent pairs roasted cardamom with dry Atlas cedar, Haitian vetiver, and a whisper of fireplace ember.",
+      "price": 1890,
+      "compare_at_price": null,
+      "fragrance_family": "Woody",
+      "top_notes": "Cardamom Pod, Cypress Leaf",
+      "middle_notes": "Atlas Cedar, Smoked Birch",
+      "base_notes": "Haitian Vetiver, Dark Amber",
+      "wax_type": "100% Natural Soy & Coconut Wax Blend",
+      "wick_type": "Unbleached Braided Cotton Wick",
+      "burn_time": "50–55 hrs",
+      "intensity": "Strong",
+      "moods": [
+        "Focus",
+        "Unwind",
+        "Romance"
+      ],
+      "occasion": [
+        "Evening",
+        "Bedtime"
+      ],
+      "featured": true,
+      "bestseller": true,
+      "active": true,
+      "seo_title": "Smoked Cedar & Vetiver — SOLÉRA Luxury Scented Candle",
+      "seo_description": "Dry Atlas cedarwood softened by earthy vetiver root.",
+      "created_at": "2026-12-22T08:29:09.698Z",
+      "updated_at": "2026-12-22T08:29:09.698Z",
+      "collection_ids": [
+        "col-evening",
+        "col-woody"
+      ],
+      "variants": [
+        {
+          "id": "prod-02-var-100",
+          "product_id": "prod-02",
+          "variant_name": "Petite Votive (100 g)",
+          "size": "100 g",
+          "sku": "SLR-SCV-100",
+          "price": 1170,
+          "stock_quantity": 25,
+          "active": true
+        },
+        {
+          "id": "prod-02-var-200",
+          "product_id": "prod-02",
+          "variant_name": "Signature Jar (200 g)",
+          "size": "200 g",
+          "sku": "SLR-SCV-200",
+          "price": 1890,
+          "stock_quantity": 19,
+          "active": true
+        },
+        {
+          "id": "prod-02-var-300",
+          "product_id": "prod-02",
+          "variant_name": "Atelier Vessel (300 g)",
+          "size": "300 g",
+          "sku": "SLR-SCV-300",
+          "price": 2680,
+          "stock_quantity": 10,
+          "active": true
+        }
+      ],
+      "images": [
+        {
+          "id": "prod-02-img-1",
+          "product_id": "prod-02",
+          "image_url": "/src/assets/images/solera_woody_candle_1797888535756.jpg",
+          "alt_text": "Smoked Cedar & Vetiver handcrafted scented candle by SOLÉRA",
+          "display_order": 1,
+          "focal_point": "center"
+        },
+        {
+          "id": "prod-02-img-2",
+          "product_id": "prod-02",
+          "image_url": "/src/assets/images/solera_hero_editorial_1797888536382.jpg",
+          "alt_text": "Smoked Cedar & Vetiver studio lifestyle view",
+          "display_order": 2,
+          "focal_point": "center"
+        }
+      ]
+    },
+    {
+      "id": "prod-03",
+      "category_id": "cat-fresh",
+      "name": "Eucalyptus & Crushed Sage",
+      "slug": "eucalyptus-crushed-sage",
+      "short_description": "Dewy green eucalyptus balanced with silvery garden sage.",
+      "description": "Formulated to clear the atmosphere after a long day. Cooling eucalyptus and lemon leaf unfold into aromatic clary sage, white tea, and damp cedar moss.",
+      "price": 1550,
+      "compare_at_price": null,
+      "fragrance_family": "Fresh",
+      "top_notes": "Eucalyptus, Crushed Mint",
+      "middle_notes": "Clary Sage, White Tea",
+      "base_notes": "Cedar Moss, Pale Woods",
+      "wax_type": "100% Natural Soy & Coconut Wax Blend",
+      "wick_type": "Unbleached Braided Cotton Wick",
+      "burn_time": "42–48 hrs",
+      "intensity": "Balanced",
+      "moods": [
+        "Refresh",
+        "Focus",
+        "Relax"
+      ],
+      "occasion": [
+        "Morning",
+        "Afternoon"
+      ],
+      "featured": true,
+      "bestseller": true,
+      "active": true,
+      "seo_title": "Eucalyptus & Crushed Sage — SOLÉRA Luxury Scented Candle",
+      "seo_description": "Dewy green eucalyptus balanced with silvery garden sage.",
+      "created_at": "2026-12-22T08:29:09.698Z",
+      "updated_at": "2026-12-22T08:29:09.698Z",
+      "collection_ids": [
+        "col-botanical",
+        "col-everyday"
+      ],
+      "variants": [
+        {
+          "id": "prod-03-var-100",
+          "product_id": "prod-03",
+          "variant_name": "Petite Votive (100 g)",
+          "size": "100 g",
+          "sku": "SLR-ECS-100",
+          "price": 960,
+          "stock_quantity": 38,
+          "active": true
+        },
+        {
+          "id": "prod-03-var-200",
+          "product_id": "prod-03",
+          "variant_name": "Signature Jar (200 g)",
+          "size": "200 g",
+          "sku": "SLR-ECS-200",
+          "price": 1550,
+          "stock_quantity": 32,
+          "active": true
+        },
+        {
+          "id": "prod-03-var-300",
+          "product_id": "prod-03",
+          "variant_name": "Atelier Vessel (300 g)",
+          "size": "300 g",
+          "sku": "SLR-ECS-300",
+          "price": 2200,
+          "stock_quantity": 18,
+          "active": true
+        }
+      ],
+      "images": [
+        {
+          "id": "prod-03-img-1",
+          "product_id": "prod-03",
+          "image_url": "/src/assets/images/solera_fresh_botanical_1797888537589.jpg",
+          "alt_text": "Eucalyptus & Crushed Sage handcrafted scented candle by SOLÉRA",
+          "display_order": 1,
+          "focal_point": "center"
+        },
+        {
+          "id": "prod-03-img-2",
+          "product_id": "prod-03",
+          "image_url": "/src/assets/images/solera_hero_editorial_1797888536382.jpg",
+          "alt_text": "Eucalyptus & Crushed Sage studio lifestyle view",
+          "display_order": 2,
+          "focal_point": "center"
+        }
+      ]
+    },
+    {
+      "id": "prod-04",
+      "category_id": "cat-gourmand",
+      "name": "Amber Vanilla Bean",
+      "slug": "amber-vanilla-bean",
+      "short_description": "Toasted Madagascar vanilla folded into golden labdanum.",
+      "description": "A refined gourmand that trades sweetness for warmth. Split vanilla pods, roasted almond milk, and bright blood orange zest settle into rich resinous amber.",
+      "price": 1750,
+      "compare_at_price": 2100,
+      "fragrance_family": "Gourmand",
+      "top_notes": "Blood Orange Peel, Nutmeg",
+      "middle_notes": "Madagascar Vanilla, Heliotrope",
+      "base_notes": "Golden Amber, Tonka Bean",
+      "wax_type": "100% Natural Soy & Coconut Wax Blend",
+      "wick_type": "Unbleached Braided Cotton Wick",
+      "burn_time": "48–52 hrs",
+      "intensity": "Balanced",
+      "moods": [
+        "Relax",
+        "Unwind",
+        "Celebrate"
+      ],
+      "occasion": [
+        "Evening",
+        "Bedtime"
+      ],
+      "featured": true,
+      "bestseller": true,
+      "active": true,
+      "seo_title": "Amber Vanilla Bean — SOLÉRA Luxury Scented Candle",
+      "seo_description": "Toasted Madagascar vanilla folded into golden labdanum.",
+      "created_at": "2026-12-22T08:29:09.698Z",
+      "updated_at": "2026-12-22T08:29:09.698Z",
+      "collection_ids": [
+        "col-everyday",
+        "col-calm"
+      ],
+      "variants": [
+        {
+          "id": "prod-04-var-100",
+          "product_id": "prod-04",
+          "variant_name": "Petite Votive (100 g)",
+          "size": "100 g",
+          "sku": "SLR-AVB-100",
+          "price": 1090,
+          "stock_quantity": 30,
+          "active": true
+        },
+        {
+          "id": "prod-04-var-200",
+          "product_id": "prod-04",
+          "variant_name": "Signature Jar (200 g)",
+          "size": "200 g",
+          "sku": "SLR-AVB-200",
+          "price": 1750,
+          "stock_quantity": 24,
+          "active": true
+        },
+        {
+          "id": "prod-04-var-300",
+          "product_id": "prod-04",
+          "variant_name": "Atelier Vessel (300 g)",
+          "size": "300 g",
+          "sku": "SLR-AVB-300",
+          "price": 2490,
+          "stock_quantity": 13,
+          "active": true
+        }
+      ],
+      "images": [
+        {
+          "id": "prod-04-img-1",
+          "product_id": "prod-04",
+          "image_url": "/src/assets/images/solera_gourmand_citrus_1797888537401.jpg",
+          "alt_text": "Amber Vanilla Bean handcrafted scented candle by SOLÉRA",
+          "display_order": 1,
+          "focal_point": "center"
+        },
+        {
+          "id": "prod-04-img-2",
+          "product_id": "prod-04",
+          "image_url": "/src/assets/images/solera_hero_editorial_1797888536382.jpg",
+          "alt_text": "Amber Vanilla Bean studio lifestyle view",
+          "display_order": 2,
+          "focal_point": "center"
+        }
+      ]
+    },
+    {
+      "id": "prod-05",
+      "category_id": "cat-gifts",
+      "name": "The Discovery Coffret",
+      "slug": "the-discovery-coffret",
+      "short_description": "Three signature 75 g miniatures with a brushed brass trimmer.",
+      "description": "Housed in an heirloom linen-textured keepsake box with taupe grosgrain ribbon. Includes Velvet Rose, Smoked Cedar, and Eucalyptus Sage alongside our antique brass wick trimmer.",
+      "price": 3650,
+      "compare_at_price": 4200,
+      "fragrance_family": "Gift Sets",
+      "top_notes": "Botanical, Citrus & Rose",
+      "middle_notes": "Clary Sage, Peony & Cedar",
+      "base_notes": "Amber, Vetiver & Soft Musk",
+      "wax_type": "100% Natural Soy & Coconut Wax Blend",
+      "wick_type": "Unbleached Braided Cotton Wick",
+      "burn_time": "60+ hrs combined",
+      "intensity": "Balanced",
+      "moods": [
+        "Celebrate",
+        "Relax",
+        "Romance"
+      ],
+      "occasion": [
+        "Morning",
+        "Afternoon",
+        "Evening"
+      ],
+      "featured": true,
+      "bestseller": true,
+      "active": true,
+      "seo_title": "The Discovery Coffret — SOLÉRA Luxury Scented Candle",
+      "seo_description": "Three signature 75 g miniatures with a brushed brass trimmer.",
+      "created_at": "2026-12-22T08:29:09.698Z",
+      "updated_at": "2026-12-22T08:29:09.698Z",
+      "collection_ids": [
+        "col-gifting"
+      ],
+      "variants": [
+        {
+          "id": "prod-05-var-std",
+          "product_id": "prod-05",
+          "variant_name": "Signature Linen Box",
+          "size": "Gift Box",
+          "sku": "SLR-GFT1-BOX",
+          "price": 3650,
+          "stock_quantity": 14,
+          "active": true
+        },
+        {
+          "id": "prod-05-var-msg",
+          "product_id": "prod-05",
+          "variant_name": "Gift Box + Brass Trimmer",
+          "size": "Deluxe Set",
+          "sku": "SLR-GFT1-DLX",
+          "price": 4300,
+          "stock_quantity": 10,
+          "active": true
+        }
+      ],
+      "images": [
+        {
+          "id": "prod-05-img-1",
+          "product_id": "prod-05",
+          "image_url": "/src/assets/images/solera_gift_set_editorial_1797888537333.jpg",
+          "alt_text": "The Discovery Coffret handcrafted scented candle by SOLÉRA",
+          "display_order": 1,
+          "focal_point": "center"
+        },
+        {
+          "id": "prod-05-img-2",
+          "product_id": "prod-05",
+          "image_url": "/src/assets/images/solera_hero_editorial_1797888536382.jpg",
+          "alt_text": "The Discovery Coffret studio lifestyle view",
+          "display_order": 2,
+          "focal_point": "center"
+        }
+      ]
+    },
+    {
+      "id": "prod-06",
+      "category_id": "cat-citrus",
+      "name": "Bergamot & Neroli Sun",
+      "slug": "bergamot-neroli-sun",
+      "short_description": "Sunlit Calabrian bergamot and crisp orange blossom.",
+      "description": "Like throwing open linen curtains onto a Mediterranean terrace. Vibrant bergamot rind and bitter petitgrain meet luminous neroli petals and warm driftwood.",
+      "price": 1590,
+      "compare_at_price": null,
+      "fragrance_family": "Citrus",
+      "top_notes": "Calabrian Bergamot, Mandarin",
+      "middle_notes": "Neroli Blossom, Petitgrain",
+      "base_notes": "Driftwood, White Musk",
+      "wax_type": "100% Natural Soy & Coconut Wax Blend",
+      "wick_type": "Unbleached Braided Cotton Wick",
+      "burn_time": "45–50 hrs",
+      "intensity": "Balanced",
+      "moods": [
+        "Refresh",
+        "Focus",
+        "Celebrate"
+      ],
+      "occasion": [
+        "Morning",
+        "Afternoon"
+      ],
+      "featured": true,
+      "bestseller": true,
+      "active": true,
+      "seo_title": "Bergamot & Neroli Sun — SOLÉRA Luxury Scented Candle",
+      "seo_description": "Sunlit Calabrian bergamot and crisp orange blossom.",
+      "created_at": "2026-12-22T08:29:09.698Z",
+      "updated_at": "2026-12-22T08:29:09.698Z",
+      "collection_ids": [
+        "col-everyday",
+        "col-citrus"
+      ],
+      "variants": [
+        {
+          "id": "prod-06-var-100",
+          "product_id": "prod-06",
+          "variant_name": "Petite Votive (100 g)",
+          "size": "100 g",
+          "sku": "SLR-BNS-100",
+          "price": 990,
+          "stock_quantity": 32,
+          "active": true
+        },
+        {
+          "id": "prod-06-var-200",
+          "product_id": "prod-06",
+          "variant_name": "Signature Jar (200 g)",
+          "size": "200 g",
+          "sku": "SLR-BNS-200",
+          "price": 1590,
+          "stock_quantity": 26,
+          "active": true
+        },
+        {
+          "id": "prod-06-var-300",
+          "product_id": "prod-06",
+          "variant_name": "Atelier Vessel (300 g)",
+          "size": "300 g",
+          "sku": "SLR-BNS-300",
+          "price": 2260,
+          "stock_quantity": 14,
+          "active": true
+        }
+      ],
+      "images": [
+        {
+          "id": "prod-06-img-1",
+          "product_id": "prod-06",
+          "image_url": "/src/assets/images/solera_gourmand_citrus_1797888537401.jpg",
+          "alt_text": "Bergamot & Neroli Sun handcrafted scented candle by SOLÉRA",
+          "display_order": 1,
+          "focal_point": "40% 60%"
+        },
+        {
+          "id": "prod-06-img-2",
+          "product_id": "prod-06",
+          "image_url": "/src/assets/images/solera_fresh_botanical_1797888537589.jpg",
+          "alt_text": "Bergamot & Neroli Sun studio lifestyle view",
+          "display_order": 2,
+          "focal_point": "center"
+        }
+      ]
+    },
+    {
+      "id": "prod-07",
+      "category_id": "cat-floral",
+      "name": "Jasmine Sambac & Linen",
+      "slug": "jasmine-sambac-linen",
+      "short_description": "Night-blooming Indian jasmine over sun-dried cotton.",
+      "description": "An homage to crisp evening breezes in courtyard gardens. Green stem accord softens lush jasmine sambac before resting on airy flax linen and blonde woods.",
+      "price": 1690,
+      "compare_at_price": null,
+      "fragrance_family": "Floral",
+      "top_notes": "Green Mandarin, Dewy Stem",
+      "middle_notes": "Jasmine Sambac, Tuberose",
+      "base_notes": "Flax Linen, Blonde Cedar",
+      "wax_type": "100% Natural Soy & Coconut Wax Blend",
+      "wick_type": "Unbleached Braided Cotton Wick",
+      "burn_time": "46–50 hrs",
+      "intensity": "Subtle",
+      "moods": [
+        "Relax",
+        "Romance"
+      ],
+      "occasion": [
+        "Afternoon",
+        "Evening"
+      ],
+      "featured": false,
+      "bestseller": false,
+      "active": true,
+      "seo_title": "Jasmine Sambac & Linen — SOLÉRA Luxury Scented Candle",
+      "seo_description": "Night-blooming Indian jasmine over sun-dried cotton.",
+      "created_at": "2026-12-22T08:29:09.698Z",
+      "updated_at": "2026-12-22T08:29:09.698Z",
+      "collection_ids": [
+        "col-floral",
+        "col-everyday"
+      ],
+      "variants": [
+        {
+          "id": "prod-07-var-100",
+          "product_id": "prod-07",
+          "variant_name": "Petite Votive (100 g)",
+          "size": "100 g",
+          "sku": "SLR-JSL-100",
+          "price": 1050,
+          "stock_quantity": 24,
+          "active": true
+        },
+        {
+          "id": "prod-07-var-200",
+          "product_id": "prod-07",
+          "variant_name": "Signature Jar (200 g)",
+          "size": "200 g",
+          "sku": "SLR-JSL-200",
+          "price": 1690,
+          "stock_quantity": 18,
+          "active": true
+        },
+        {
+          "id": "prod-07-var-300",
+          "product_id": "prod-07",
+          "variant_name": "Atelier Vessel (300 g)",
+          "size": "300 g",
+          "sku": "SLR-JSL-300",
+          "price": 2400,
+          "stock_quantity": 10,
+          "active": true
+        }
+      ],
+      "images": [
+        {
+          "id": "prod-07-img-1",
+          "product_id": "prod-07",
+          "image_url": "/src/assets/images/solera_floral_candle_1797888536832.jpg",
+          "alt_text": "Jasmine Sambac & Linen handcrafted scented candle by SOLÉRA",
+          "display_order": 1,
+          "focal_point": "60% 45%"
+        },
+        {
+          "id": "prod-07-img-2",
+          "product_id": "prod-07",
+          "image_url": "/src/assets/images/solera_fresh_botanical_1797888537589.jpg",
+          "alt_text": "Jasmine Sambac & Linen studio lifestyle view",
+          "display_order": 2,
+          "focal_point": "center"
+        }
+      ]
+    },
+    {
+      "id": "prod-08",
+      "category_id": "cat-woody",
+      "name": "Mysore Sandalwood Reserve",
+      "slug": "mysore-sandalwood-reserve",
+      "short_description": "Creamy Indian sandalwood with dry iris and black tea.",
+      "description": "Our quietest meditation candle. Smooth, lactonic sandalwood blends effortlessly with powdery orris butter, smoked black tea leaves, and papyrus.",
+      "price": 2150,
+      "compare_at_price": 2450,
+      "fragrance_family": "Woody",
+      "top_notes": "Black Tea Leaf, Violet",
+      "middle_notes": "Orris Butter, Papyrus",
+      "base_notes": "Mysore Sandalwood, Cedar",
+      "wax_type": "100% Natural Soy & Coconut Wax Blend",
+      "wick_type": "Unbleached Braided Cotton Wick",
+      "burn_time": "52–56 hrs",
+      "intensity": "Balanced",
+      "moods": [
+        "Focus",
+        "Unwind",
+        "Relax"
+      ],
+      "occasion": [
+        "Evening",
+        "Bedtime"
+      ],
+      "featured": true,
+      "bestseller": false,
+      "active": true,
+      "seo_title": "Mysore Sandalwood Reserve — SOLÉRA Luxury Scented Candle",
+      "seo_description": "Creamy Indian sandalwood with dry iris and black tea.",
+      "created_at": "2026-12-22T08:29:09.698Z",
+      "updated_at": "2026-12-22T08:29:09.698Z",
+      "collection_ids": [
+        "col-evening",
+        "col-woody",
+        "col-calm"
+      ],
+      "variants": [
+        {
+          "id": "prod-08-var-100",
+          "product_id": "prod-08",
+          "variant_name": "Petite Votive (100 g)",
+          "size": "100 g",
+          "sku": "SLR-MSR-100",
+          "price": 1330,
+          "stock_quantity": 17,
+          "active": true
+        },
+        {
+          "id": "prod-08-var-200",
+          "product_id": "prod-08",
+          "variant_name": "Signature Jar (200 g)",
+          "size": "200 g",
+          "sku": "SLR-MSR-200",
+          "price": 2150,
+          "stock_quantity": 11,
+          "active": true
+        },
+        {
+          "id": "prod-08-var-300",
+          "product_id": "prod-08",
+          "variant_name": "Atelier Vessel (300 g)",
+          "size": "300 g",
+          "sku": "SLR-MSR-300",
+          "price": 3050,
+          "stock_quantity": 6,
+          "active": true
+        }
+      ],
+      "images": [
+        {
+          "id": "prod-08-img-1",
+          "product_id": "prod-08",
+          "image_url": "/src/assets/images/solera_woody_candle_1797888535756.jpg",
+          "alt_text": "Mysore Sandalwood Reserve handcrafted scented candle by SOLÉRA",
+          "display_order": 1,
+          "focal_point": "30% 40%"
+        },
+        {
+          "id": "prod-08-img-2",
+          "product_id": "prod-08",
+          "image_url": "/src/assets/images/solera_hero_editorial_1797888536382.jpg",
+          "alt_text": "Mysore Sandalwood Reserve studio lifestyle view",
+          "display_order": 2,
+          "focal_point": "center"
+        }
+      ]
+    },
+    {
+      "id": "prod-09",
+      "category_id": "cat-fresh",
+      "name": "White Tea & Bamboo",
+      "slug": "white-tea-bamboo",
+      "short_description": "Steeped silver needle tea leaves and green bamboo stalk.",
+      "description": "Minimalist and airy. Delicate white tea vapor merges with sliced cucumber water, fresh bamboo, and serene white amber for effortless daytime focus.",
+      "price": 1490,
+      "compare_at_price": null,
+      "fragrance_family": "Fresh",
+      "top_notes": "Bamboo Leaf, Bergamot Mist",
+      "middle_notes": "Silver Needle Tea, Water Lily",
+      "base_notes": "White Amber, Hinoki",
+      "wax_type": "100% Natural Soy & Coconut Wax Blend",
+      "wick_type": "Unbleached Braided Cotton Wick",
+      "burn_time": "42–46 hrs",
+      "intensity": "Subtle",
+      "moods": [
+        "Focus",
+        "Refresh"
+      ],
+      "occasion": [
+        "Morning",
+        "Afternoon"
+      ],
+      "featured": false,
+      "bestseller": false,
+      "active": true,
+      "seo_title": "White Tea & Bamboo — SOLÉRA Luxury Scented Candle",
+      "seo_description": "Steeped silver needle tea leaves and green bamboo stalk.",
+      "created_at": "2026-12-22T08:29:09.698Z",
+      "updated_at": "2026-12-22T08:29:09.698Z",
+      "collection_ids": [
+        "col-botanical",
+        "col-everyday"
+      ],
+      "variants": [
+        {
+          "id": "prod-09-var-100",
+          "product_id": "prod-09",
+          "variant_name": "Petite Votive (100 g)",
+          "size": "100 g",
+          "sku": "SLR-WTB-100",
+          "price": 920,
+          "stock_quantity": 36,
+          "active": true
+        },
+        {
+          "id": "prod-09-var-200",
+          "product_id": "prod-09",
+          "variant_name": "Signature Jar (200 g)",
+          "size": "200 g",
+          "sku": "SLR-WTB-200",
+          "price": 1490,
+          "stock_quantity": 30,
+          "active": true
+        },
+        {
+          "id": "prod-09-var-300",
+          "product_id": "prod-09",
+          "variant_name": "Atelier Vessel (300 g)",
+          "size": "300 g",
+          "sku": "SLR-WTB-300",
+          "price": 2120,
+          "stock_quantity": 17,
+          "active": true
+        }
+      ],
+      "images": [
+        {
+          "id": "prod-09-img-1",
+          "product_id": "prod-09",
+          "image_url": "/src/assets/images/solera_fresh_botanical_1797888537589.jpg",
+          "alt_text": "White Tea & Bamboo handcrafted scented candle by SOLÉRA",
+          "display_order": 1,
+          "focal_point": "55% 40%"
+        },
+        {
+          "id": "prod-09-img-2",
+          "product_id": "prod-09",
+          "image_url": "/src/assets/images/solera_floral_candle_1797888536832.jpg",
+          "alt_text": "White Tea & Bamboo studio lifestyle view",
+          "display_order": 2,
+          "focal_point": "center"
+        }
+      ]
+    },
+    {
+      "id": "prod-10",
+      "category_id": "cat-relaxation",
+      "name": "French Lavender & Chamomile",
+      "slug": "french-lavender-chamomile",
+      "short_description": "Wild Provence lavender tempered with Roman chamomile.",
+      "description": "Crafted specifically for bedtime wind-downs. Herbaceous lavender buds soften into honeyed chamomile blossom, warm oat milk, and soft sandalwood.",
+      "price": 1590,
+      "compare_at_price": null,
+      "fragrance_family": "Floral",
+      "top_notes": "Provence Lavender, Bergamot",
+      "middle_notes": "Roman Chamomile, Oat Milk",
+      "base_notes": "Soft Sandalwood, Tonka",
+      "wax_type": "100% Natural Soy & Coconut Wax Blend",
+      "wick_type": "Unbleached Braided Cotton Wick",
+      "burn_time": "46–50 hrs",
+      "intensity": "Subtle",
+      "moods": [
+        "Relax",
+        "Unwind"
+      ],
+      "occasion": [
+        "Bedtime",
+        "Evening"
+      ],
+      "featured": true,
+      "bestseller": false,
+      "active": true,
+      "seo_title": "French Lavender & Chamomile — SOLÉRA Luxury Scented Candle",
+      "seo_description": "Wild Provence lavender tempered with Roman chamomile.",
+      "created_at": "2026-12-22T08:29:09.698Z",
+      "updated_at": "2026-12-22T08:29:09.698Z",
+      "collection_ids": [
+        "col-calm",
+        "col-floral"
+      ],
+      "variants": [
+        {
+          "id": "prod-10-var-100",
+          "product_id": "prod-10",
+          "variant_name": "Petite Votive (100 g)",
+          "size": "100 g",
+          "sku": "SLR-FLC-100",
+          "price": 990,
+          "stock_quantity": 28,
+          "active": true
+        },
+        {
+          "id": "prod-10-var-200",
+          "product_id": "prod-10",
+          "variant_name": "Signature Jar (200 g)",
+          "size": "200 g",
+          "sku": "SLR-FLC-200",
+          "price": 1590,
+          "stock_quantity": 22,
+          "active": true
+        },
+        {
+          "id": "prod-10-var-300",
+          "product_id": "prod-10",
+          "variant_name": "Atelier Vessel (300 g)",
+          "size": "300 g",
+          "sku": "SLR-FLC-300",
+          "price": 2260,
+          "stock_quantity": 12,
+          "active": true
+        }
+      ],
+      "images": [
+        {
+          "id": "prod-10-img-1",
+          "product_id": "prod-10",
+          "image_url": "/src/assets/images/solera_floral_candle_1797888536832.jpg",
+          "alt_text": "French Lavender & Chamomile handcrafted scented candle by SOLÉRA",
+          "display_order": 1,
+          "focal_point": "45% 55%"
+        },
+        {
+          "id": "prod-10-img-2",
+          "product_id": "prod-10",
+          "image_url": "/src/assets/images/solera_fresh_botanical_1797888537589.jpg",
+          "alt_text": "French Lavender & Chamomile studio lifestyle view",
+          "display_order": 2,
+          "focal_point": "center"
+        }
+      ]
+    },
+    {
+      "id": "prod-11",
+      "category_id": "cat-gourmand",
+      "name": "Roasted Fig & Tonka",
+      "slug": "roasted-fig-tonka",
+      "short_description": "Dark Mediterranean fig wrapped in toasted tonka bean.",
+      "description": "Velvety and evocative. Jammy black fig and crushed green leaf meet caramelized coconut bark, creamy tonka, and dry cedarwood shavings.",
+      "price": 1790,
+      "compare_at_price": null,
+      "fragrance_family": "Gourmand",
+      "top_notes": "Green Fig Leaf, Cassis",
+      "middle_notes": "Black Fig Pulp, Iris",
+      "base_notes": "Toasted Tonka, Cedarwood",
+      "wax_type": "100% Natural Soy & Coconut Wax Blend",
+      "wick_type": "Unbleached Braided Cotton Wick",
+      "burn_time": "48–52 hrs",
+      "intensity": "Balanced",
+      "moods": [
+        "Romance",
+        "Unwind",
+        "Celebrate"
+      ],
+      "occasion": [
+        "Afternoon",
+        "Evening"
+      ],
+      "featured": false,
+      "bestseller": false,
+      "active": true,
+      "seo_title": "Roasted Fig & Tonka — SOLÉRA Luxury Scented Candle",
+      "seo_description": "Dark Mediterranean fig wrapped in toasted tonka bean.",
+      "created_at": "2026-12-22T08:29:09.698Z",
+      "updated_at": "2026-12-22T08:29:09.698Z",
+      "collection_ids": [
+        "col-evening",
+        "col-calm"
+      ],
+      "variants": [
+        {
+          "id": "prod-11-var-100",
+          "product_id": "prod-11",
+          "variant_name": "Petite Votive (100 g)",
+          "size": "100 g",
+          "sku": "SLR-RFT-100",
+          "price": 1110,
+          "stock_quantity": 23,
+          "active": true
+        },
+        {
+          "id": "prod-11-var-200",
+          "product_id": "prod-11",
+          "variant_name": "Signature Jar (200 g)",
+          "size": "200 g",
+          "sku": "SLR-RFT-200",
+          "price": 1790,
+          "stock_quantity": 17,
+          "active": true
+        },
+        {
+          "id": "prod-11-var-300",
+          "product_id": "prod-11",
+          "variant_name": "Atelier Vessel (300 g)",
+          "size": "300 g",
+          "sku": "SLR-RFT-300",
+          "price": 2540,
+          "stock_quantity": 9,
+          "active": true
+        }
+      ],
+      "images": [
+        {
+          "id": "prod-11-img-1",
+          "product_id": "prod-11",
+          "image_url": "/src/assets/images/solera_gourmand_citrus_1797888537401.jpg",
+          "alt_text": "Roasted Fig & Tonka handcrafted scented candle by SOLÉRA",
+          "display_order": 1,
+          "focal_point": "60% 50%"
+        },
+        {
+          "id": "prod-11-img-2",
+          "product_id": "prod-11",
+          "image_url": "/src/assets/images/solera_woody_candle_1797888535756.jpg",
+          "alt_text": "Roasted Fig & Tonka studio lifestyle view",
+          "display_order": 2,
+          "focal_point": "center"
+        }
+      ]
+    },
+    {
+      "id": "prod-12",
+      "category_id": "cat-citrus",
+      "name": "Sicilian Lemon & Verbena",
+      "slug": "sicilian-lemon-verbena",
+      "short_description": "Zesty yellow lemon peel blended with crushed verbena.",
+      "description": "Bright, sparkling clarity for kitchens and studios. Cold-pressed Sicilian lemon rind opens over green verbena leaves, basil, and pale mineral musk.",
+      "price": 1450,
+      "compare_at_price": null,
+      "fragrance_family": "Citrus",
+      "top_notes": "Sicilian Lemon, Citron Zest",
+      "middle_notes": "Lemon Verbena, Sweet Basil",
+      "base_notes": "Vetiver Grass, Crisp Musk",
+      "wax_type": "100% Natural Soy & Coconut Wax Blend",
+      "wick_type": "Unbleached Braided Cotton Wick",
+      "burn_time": "40–45 hrs",
+      "intensity": "Strong",
+      "moods": [
+        "Refresh",
+        "Focus"
+      ],
+      "occasion": [
+        "Morning",
+        "Afternoon"
+      ],
+      "featured": false,
+      "bestseller": false,
+      "active": true,
+      "seo_title": "Sicilian Lemon & Verbena — SOLÉRA Luxury Scented Candle",
+      "seo_description": "Zesty yellow lemon peel blended with crushed verbena.",
+      "created_at": "2026-12-22T08:29:09.698Z",
+      "updated_at": "2026-12-22T08:29:09.698Z",
+      "collection_ids": [
+        "col-citrus",
+        "col-botanical"
+      ],
+      "variants": [
+        {
+          "id": "prod-12-var-100",
+          "product_id": "prod-12",
+          "variant_name": "Petite Votive (100 g)",
+          "size": "100 g",
+          "sku": "SLR-SLV-100",
+          "price": 900,
+          "stock_quantity": 31,
+          "active": true
+        },
+        {
+          "id": "prod-12-var-200",
+          "product_id": "prod-12",
+          "variant_name": "Signature Jar (200 g)",
+          "size": "200 g",
+          "sku": "SLR-SLV-200",
+          "price": 1450,
+          "stock_quantity": 25,
+          "active": true
+        },
+        {
+          "id": "prod-12-var-300",
+          "product_id": "prod-12",
+          "variant_name": "Atelier Vessel (300 g)",
+          "size": "300 g",
+          "sku": "SLR-SLV-300",
+          "price": 2060,
+          "stock_quantity": 14,
+          "active": true
+        }
+      ],
+      "images": [
+        {
+          "id": "prod-12-img-1",
+          "product_id": "prod-12",
+          "image_url": "/src/assets/images/solera_fresh_botanical_1797888537589.jpg",
+          "alt_text": "Sicilian Lemon & Verbena handcrafted scented candle by SOLÉRA",
+          "display_order": 1,
+          "focal_point": "40% 45%"
+        },
+        {
+          "id": "prod-12-img-2",
+          "product_id": "prod-12",
+          "image_url": "/src/assets/images/solera_gourmand_citrus_1797888537401.jpg",
+          "alt_text": "Sicilian Lemon & Verbena studio lifestyle view",
+          "display_order": 2,
+          "focal_point": "center"
+        }
+      ]
+    },
+    {
+      "id": "prod-13",
+      "category_id": "cat-woody",
+      "name": "Oud & Smoked Saffron",
+      "slug": "oud-smoked-saffron",
+      "short_description": "Precious Kashmiri saffron over resinous agarwood.",
+      "description": "Rich, theatrical, and deeply comforting for evening gatherings. Warm saffron threads lace through leather accord, dark oud wood, and golden labdanum.",
+      "price": 2290,
+      "compare_at_price": 2650,
+      "fragrance_family": "Woody",
+      "top_notes": "Kashmiri Saffron, Elemi",
+      "middle_notes": "Damask Rose, Soft Suede",
+      "base_notes": "Agarwood, Smoked Labdanum",
+      "wax_type": "100% Natural Soy & Coconut Wax Blend",
+      "wick_type": "Unbleached Braided Cotton Wick",
+      "burn_time": "54–58 hrs",
+      "intensity": "Strong",
+      "moods": [
+        "Romance",
+        "Celebrate",
+        "Unwind"
+      ],
+      "occasion": [
+        "Evening"
+      ],
+      "featured": false,
+      "bestseller": false,
+      "active": true,
+      "seo_title": "Oud & Smoked Saffron — SOLÉRA Luxury Scented Candle",
+      "seo_description": "Precious Kashmiri saffron over resinous agarwood.",
+      "created_at": "2026-12-22T08:29:09.698Z",
+      "updated_at": "2026-12-22T08:29:09.698Z",
+      "collection_ids": [
+        "col-evening",
+        "col-woody"
+      ],
+      "variants": [
+        {
+          "id": "prod-13-var-100",
+          "product_id": "prod-13",
+          "variant_name": "Petite Votive (100 g)",
+          "size": "100 g",
+          "sku": "SLR-OSS-100",
+          "price": 1420,
+          "stock_quantity": 15,
+          "active": true
+        },
+        {
+          "id": "prod-13-var-200",
+          "product_id": "prod-13",
+          "variant_name": "Signature Jar (200 g)",
+          "size": "200 g",
+          "sku": "SLR-OSS-200",
+          "price": 2290,
+          "stock_quantity": 9,
+          "active": true
+        },
+        {
+          "id": "prod-13-var-300",
+          "product_id": "prod-13",
+          "variant_name": "Atelier Vessel (300 g)",
+          "size": "300 g",
+          "sku": "SLR-OSS-300",
+          "price": 3250,
+          "stock_quantity": 5,
+          "active": true
+        }
+      ],
+      "images": [
+        {
+          "id": "prod-13-img-1",
+          "product_id": "prod-13",
+          "image_url": "/src/assets/images/solera_woody_candle_1797888535756.jpg",
+          "alt_text": "Oud & Smoked Saffron handcrafted scented candle by SOLÉRA",
+          "display_order": 1,
+          "focal_point": "65% 45%"
+        },
+        {
+          "id": "prod-13-img-2",
+          "product_id": "prod-13",
+          "image_url": "/src/assets/images/solera_gourmand_citrus_1797888537401.jpg",
+          "alt_text": "Oud & Smoked Saffron studio lifestyle view",
+          "display_order": 2,
+          "focal_point": "center"
+        }
+      ]
+    },
+    {
+      "id": "prod-14",
+      "category_id": "cat-fresh",
+      "name": "Rain on Limestone",
+      "slug": "rain-on-limestone",
+      "short_description": "Mineral petrichor, damp moss, and cool morning air.",
+      "description": "Captures the quiet hush right after a monsoon shower. Ozonic raindrop notes drift over wet travertine, crushed geranium leaf, and soft oakmoss.",
+      "price": 1650,
+      "compare_at_price": null,
+      "fragrance_family": "Fresh",
+      "top_notes": "Rain Accord, Aldehydes",
+      "middle_notes": "Geranium Leaf, Cool Stone",
+      "base_notes": "Oakmoss, Driftwood",
+      "wax_type": "100% Natural Soy & Coconut Wax Blend",
+      "wick_type": "Unbleached Braided Cotton Wick",
+      "burn_time": "45–48 hrs",
+      "intensity": "Subtle",
+      "moods": [
+        "Refresh",
+        "Relax",
+        "Focus"
+      ],
+      "occasion": [
+        "Morning",
+        "Afternoon"
+      ],
+      "featured": false,
+      "bestseller": false,
+      "active": true,
+      "seo_title": "Rain on Limestone — SOLÉRA Luxury Scented Candle",
+      "seo_description": "Mineral petrichor, damp moss, and cool morning air.",
+      "created_at": "2026-12-22T08:29:09.698Z",
+      "updated_at": "2026-12-22T08:29:09.698Z",
+      "collection_ids": [
+        "col-botanical",
+        "col-calm"
+      ],
+      "variants": [
+        {
+          "id": "prod-14-var-100",
+          "product_id": "prod-14",
+          "variant_name": "Petite Votive (100 g)",
+          "size": "100 g",
+          "sku": "SLR-ROL-100",
+          "price": 1020,
+          "stock_quantity": 26,
+          "active": true
+        },
+        {
+          "id": "prod-14-var-200",
+          "product_id": "prod-14",
+          "variant_name": "Signature Jar (200 g)",
+          "size": "200 g",
+          "sku": "SLR-ROL-200",
+          "price": 1650,
+          "stock_quantity": 20,
+          "active": true
+        },
+        {
+          "id": "prod-14-var-300",
+          "product_id": "prod-14",
+          "variant_name": "Atelier Vessel (300 g)",
+          "size": "300 g",
+          "sku": "SLR-ROL-300",
+          "price": 2340,
+          "stock_quantity": 11,
+          "active": true
+        }
+      ],
+      "images": [
+        {
+          "id": "prod-14-img-1",
+          "product_id": "prod-14",
+          "image_url": "/src/assets/images/solera_fresh_botanical_1797888537589.jpg",
+          "alt_text": "Rain on Limestone handcrafted scented candle by SOLÉRA",
+          "display_order": 1,
+          "focal_point": "35% 60%"
+        },
+        {
+          "id": "prod-14-img-2",
+          "product_id": "prod-14",
+          "image_url": "/src/assets/images/solera_hero_editorial_1797888536382.jpg",
+          "alt_text": "Rain on Limestone studio lifestyle view",
+          "display_order": 2,
+          "focal_point": "center"
+        }
+      ]
+    },
+    {
+      "id": "prod-15",
+      "category_id": "cat-gourmand",
+      "name": "Cardamom Chai & Cream",
+      "slug": "cardamom-chai-cream",
+      "short_description": "Crushed green cardamom, Assam tea, and frothed milk.",
+      "description": "A nostalgic afternoon ritual poured into matte ceramic. Spicy ginger root and green cardamom warm steamed Assam leaves, cinnamon bark, and velvety vanilla.",
+      "price": 1690,
+      "compare_at_price": null,
+      "fragrance_family": "Gourmand",
+      "top_notes": "Green Cardamom, Fresh Ginger",
+      "middle_notes": "Assam Black Tea, Cinnamon",
+      "base_notes": "Steamed Milk, Brown Sugar",
+      "wax_type": "100% Natural Soy & Coconut Wax Blend",
+      "wick_type": "Unbleached Braided Cotton Wick",
+      "burn_time": "46–50 hrs",
+      "intensity": "Strong",
+      "moods": [
+        "Relax",
+        "Celebrate",
+        "Unwind"
+      ],
+      "occasion": [
+        "Afternoon",
+        "Evening"
+      ],
+      "featured": false,
+      "bestseller": false,
+      "active": true,
+      "seo_title": "Cardamom Chai & Cream — SOLÉRA Luxury Scented Candle",
+      "seo_description": "Crushed green cardamom, Assam tea, and frothed milk.",
+      "created_at": "2026-12-22T08:29:09.698Z",
+      "updated_at": "2026-12-22T08:29:09.698Z",
+      "collection_ids": [
+        "col-everyday",
+        "col-calm"
+      ],
+      "variants": [
+        {
+          "id": "prod-15-var-100",
+          "product_id": "prod-15",
+          "variant_name": "Petite Votive (100 g)",
+          "size": "100 g",
+          "sku": "SLR-CCC-100",
+          "price": 1050,
+          "stock_quantity": 33,
+          "active": true
+        },
+        {
+          "id": "prod-15-var-200",
+          "product_id": "prod-15",
+          "variant_name": "Signature Jar (200 g)",
+          "size": "200 g",
+          "sku": "SLR-CCC-200",
+          "price": 1690,
+          "stock_quantity": 27,
+          "active": true
+        },
+        {
+          "id": "prod-15-var-300",
+          "product_id": "prod-15",
+          "variant_name": "Atelier Vessel (300 g)",
+          "size": "300 g",
+          "sku": "SLR-CCC-300",
+          "price": 2400,
+          "stock_quantity": 15,
+          "active": true
+        }
+      ],
+      "images": [
+        {
+          "id": "prod-15-img-1",
+          "product_id": "prod-15",
+          "image_url": "/src/assets/images/solera_gourmand_citrus_1797888537401.jpg",
+          "alt_text": "Cardamom Chai & Cream handcrafted scented candle by SOLÉRA",
+          "display_order": 1,
+          "focal_point": "45% 40%"
+        },
+        {
+          "id": "prod-15-img-2",
+          "product_id": "prod-15",
+          "image_url": "/src/assets/images/solera_floral_candle_1797888536832.jpg",
+          "alt_text": "Cardamom Chai & Cream studio lifestyle view",
+          "display_order": 2,
+          "focal_point": "center"
+        }
+      ]
+    },
+    {
+      "id": "prod-16",
+      "category_id": "cat-seasonal",
+      "name": "Monsoon Earth & Vetiver",
+      "slug": "monsoon-earth-vetiver",
+      "short_description": "First rains over warm clay, khus root, and cedar leaf.",
+      "description": "A seasonal tribute to Indian monsoons. Earthy khus (vetiver) oil blends with rain-soaked terracotta, crushed tulsi leaves, and dry patchouli.",
+      "price": 1790,
+      "compare_at_price": null,
+      "fragrance_family": "Woody",
+      "top_notes": "Tulsi Leaf, Bergamot Rain",
+      "middle_notes": "Baked Clay, Iris Root",
+      "base_notes": "Khus Vetiver, Patchouli",
+      "wax_type": "100% Natural Soy & Coconut Wax Blend",
+      "wick_type": "Unbleached Braided Cotton Wick",
+      "burn_time": "48–52 hrs",
+      "intensity": "Balanced",
+      "moods": [
+        "Relax",
+        "Focus",
+        "Unwind"
+      ],
+      "occasion": [
+        "Afternoon",
+        "Evening"
+      ],
+      "featured": false,
+      "bestseller": false,
+      "active": true,
+      "seo_title": "Monsoon Earth & Vetiver — SOLÉRA Luxury Scented Candle",
+      "seo_description": "First rains over warm clay, khus root, and cedar leaf.",
+      "created_at": "2026-12-22T08:29:09.698Z",
+      "updated_at": "2026-12-22T08:29:09.698Z",
+      "collection_ids": [
+        "col-botanical",
+        "col-woody"
+      ],
+      "variants": [
+        {
+          "id": "prod-16-var-100",
+          "product_id": "prod-16",
+          "variant_name": "Petite Votive (100 g)",
+          "size": "100 g",
+          "sku": "SLR-MEV-100",
+          "price": 1110,
+          "stock_quantity": 22,
+          "active": true
+        },
+        {
+          "id": "prod-16-var-200",
+          "product_id": "prod-16",
+          "variant_name": "Signature Jar (200 g)",
+          "size": "200 g",
+          "sku": "SLR-MEV-200",
+          "price": 1790,
+          "stock_quantity": 16,
+          "active": true
+        },
+        {
+          "id": "prod-16-var-300",
+          "product_id": "prod-16",
+          "variant_name": "Atelier Vessel (300 g)",
+          "size": "300 g",
+          "sku": "SLR-MEV-300",
+          "price": 2540,
+          "stock_quantity": 9,
+          "active": true
+        }
+      ],
+      "images": [
+        {
+          "id": "prod-16-img-1",
+          "product_id": "prod-16",
+          "image_url": "/src/assets/images/solera_woody_candle_1797888535756.jpg",
+          "alt_text": "Monsoon Earth & Vetiver handcrafted scented candle by SOLÉRA",
+          "display_order": 1,
+          "focal_point": "50% 60%"
+        },
+        {
+          "id": "prod-16-img-2",
+          "product_id": "prod-16",
+          "image_url": "/src/assets/images/solera_fresh_botanical_1797888537589.jpg",
+          "alt_text": "Monsoon Earth & Vetiver studio lifestyle view",
+          "display_order": 2,
+          "focal_point": "center"
+        }
+      ]
+    },
+    {
+      "id": "prod-17",
+      "category_id": "cat-floral",
+      "name": "Orange Blossom & Honey",
+      "slug": "orange-blossom-honey",
+      "short_description": "Wild orchard neroli drizzled with raw golden honey.",
+      "description": "Warm and luminous like late afternoon light. Sweet mandarin blossom entwines with raw wildflower honey, beeswax warmth, and creamy white sandalwood.",
+      "price": 1650,
+      "compare_at_price": null,
+      "fragrance_family": "Floral",
+      "top_notes": "Mandarin Blossom, Honey",
+      "middle_notes": "Orange Flower, Jasmine",
+      "base_notes": "Beeswax, White Sandalwood",
+      "wax_type": "100% Natural Soy & Coconut Wax Blend",
+      "wick_type": "Unbleached Braided Cotton Wick",
+      "burn_time": "45–50 hrs",
+      "intensity": "Balanced",
+      "moods": [
+        "Celebrate",
+        "Romance",
+        "Refresh"
+      ],
+      "occasion": [
+        "Morning",
+        "Afternoon"
+      ],
+      "featured": false,
+      "bestseller": false,
+      "active": true,
+      "seo_title": "Orange Blossom & Honey — SOLÉRA Luxury Scented Candle",
+      "seo_description": "Wild orchard neroli drizzled with raw golden honey.",
+      "created_at": "2026-12-22T08:29:09.698Z",
+      "updated_at": "2026-12-22T08:29:09.698Z",
+      "collection_ids": [
+        "col-floral",
+        "col-everyday"
+      ],
+      "variants": [
+        {
+          "id": "prod-17-var-100",
+          "product_id": "prod-17",
+          "variant_name": "Petite Votive (100 g)",
+          "size": "100 g",
+          "sku": "SLR-OBH-100",
+          "price": 1020,
+          "stock_quantity": 27,
+          "active": true
+        },
+        {
+          "id": "prod-17-var-200",
+          "product_id": "prod-17",
+          "variant_name": "Signature Jar (200 g)",
+          "size": "200 g",
+          "sku": "SLR-OBH-200",
+          "price": 1650,
+          "stock_quantity": 21,
+          "active": true
+        },
+        {
+          "id": "prod-17-var-300",
+          "product_id": "prod-17",
+          "variant_name": "Atelier Vessel (300 g)",
+          "size": "300 g",
+          "sku": "SLR-OBH-300",
+          "price": 2340,
+          "stock_quantity": 12,
+          "active": true
+        }
+      ],
+      "images": [
+        {
+          "id": "prod-17-img-1",
+          "product_id": "prod-17",
+          "image_url": "/src/assets/images/solera_floral_candle_1797888536832.jpg",
+          "alt_text": "Orange Blossom & Honey handcrafted scented candle by SOLÉRA",
+          "display_order": 1,
+          "focal_point": "55% 60%"
+        },
+        {
+          "id": "prod-17-img-2",
+          "product_id": "prod-17",
+          "image_url": "/src/assets/images/solera_gourmand_citrus_1797888537401.jpg",
+          "alt_text": "Orange Blossom & Honey studio lifestyle view",
+          "display_order": 2,
+          "focal_point": "center"
+        }
+      ]
+    },
+    {
+      "id": "prod-18",
+      "category_id": "cat-relaxation",
+      "name": "Palo Santo & White Sage",
+      "slug": "palo-santo-white-sage",
+      "short_description": "Sacred smoked wood paired with crisp cleansing sage.",
+      "description": "A grounding blend crafted for quiet resets and mindful evenings. Sweet balsamic palo santo curls with dry white sage, black pepper, and hinoki.",
+      "price": 1850,
+      "compare_at_price": null,
+      "fragrance_family": "Woody",
+      "top_notes": "White Sage, Black Pepper",
+      "middle_notes": "Palo Santo, Cypress",
+      "base_notes": "Hinoki Wood, Soft Incense",
+      "wax_type": "100% Natural Soy & Coconut Wax Blend",
+      "wick_type": "Unbleached Braided Cotton Wick",
+      "burn_time": "48–54 hrs",
+      "intensity": "Balanced",
+      "moods": [
+        "Relax",
+        "Unwind",
+        "Focus"
+      ],
+      "occasion": [
+        "Evening",
+        "Bedtime"
+      ],
+      "featured": false,
+      "bestseller": false,
+      "active": true,
+      "seo_title": "Palo Santo & White Sage — SOLÉRA Luxury Scented Candle",
+      "seo_description": "Sacred smoked wood paired with crisp cleansing sage.",
+      "created_at": "2026-12-22T08:29:09.698Z",
+      "updated_at": "2026-12-22T08:29:09.698Z",
+      "collection_ids": [
+        "col-calm",
+        "col-evening"
+      ],
+      "variants": [
+        {
+          "id": "prod-18-var-100",
+          "product_id": "prod-18",
+          "variant_name": "Petite Votive (100 g)",
+          "size": "100 g",
+          "sku": "SLR-PSW-100",
+          "price": 1150,
+          "stock_quantity": 21,
+          "active": true
+        },
+        {
+          "id": "prod-18-var-200",
+          "product_id": "prod-18",
+          "variant_name": "Signature Jar (200 g)",
+          "size": "200 g",
+          "sku": "SLR-PSW-200",
+          "price": 1850,
+          "stock_quantity": 15,
+          "active": true
+        },
+        {
+          "id": "prod-18-var-300",
+          "product_id": "prod-18",
+          "variant_name": "Atelier Vessel (300 g)",
+          "size": "300 g",
+          "sku": "SLR-PSW-300",
+          "price": 2630,
+          "stock_quantity": 8,
+          "active": true
+        }
+      ],
+      "images": [
+        {
+          "id": "prod-18-img-1",
+          "product_id": "prod-18",
+          "image_url": "/src/assets/images/solera_woody_candle_1797888535756.jpg",
+          "alt_text": "Palo Santo & White Sage handcrafted scented candle by SOLÉRA",
+          "display_order": 1,
+          "focal_point": "40% 50%"
+        },
+        {
+          "id": "prod-18-img-2",
+          "product_id": "prod-18",
+          "image_url": "/src/assets/images/solera_hero_editorial_1797888536382.jpg",
+          "alt_text": "Palo Santo & White Sage studio lifestyle view",
+          "display_order": 2,
+          "focal_point": "center"
+        }
+      ]
+    },
+    {
+      "id": "prod-19",
+      "category_id": "cat-citrus",
+      "name": "Blood Orange & Rosemary",
+      "slug": "blood-orange-rosemary",
+      "short_description": "Sun-ripened Sicilian orange balanced with herbal rosemary.",
+      "description": "Crisp, Mediterranean energy for slow weekend mornings. Juicy blood orange and ruby grapefruit meet crushed rosemary sprig and dry cedar.",
+      "price": 1550,
+      "compare_at_price": null,
+      "fragrance_family": "Citrus",
+      "top_notes": "Blood Orange, Grapefruit",
+      "middle_notes": "Rosemary Sprig, Mint",
+      "base_notes": "Dry Cedar, Amberwood",
+      "wax_type": "100% Natural Soy & Coconut Wax Blend",
+      "wick_type": "Unbleached Braided Cotton Wick",
+      "burn_time": "44–48 hrs",
+      "intensity": "Balanced",
+      "moods": [
+        "Refresh",
+        "Focus",
+        "Celebrate"
+      ],
+      "occasion": [
+        "Morning",
+        "Afternoon"
+      ],
+      "featured": false,
+      "bestseller": false,
+      "active": true,
+      "seo_title": "Blood Orange & Rosemary — SOLÉRA Luxury Scented Candle",
+      "seo_description": "Sun-ripened Sicilian orange balanced with herbal rosemary.",
+      "created_at": "2026-12-22T08:29:09.698Z",
+      "updated_at": "2026-12-22T08:29:09.698Z",
+      "collection_ids": [
+        "col-citrus",
+        "col-botanical"
+      ],
+      "variants": [
+        {
+          "id": "prod-19-var-100",
+          "product_id": "prod-19",
+          "variant_name": "Petite Votive (100 g)",
+          "size": "100 g",
+          "sku": "SLR-BOR-100",
+          "price": 960,
+          "stock_quantity": 29,
+          "active": true
+        },
+        {
+          "id": "prod-19-var-200",
+          "product_id": "prod-19",
+          "variant_name": "Signature Jar (200 g)",
+          "size": "200 g",
+          "sku": "SLR-BOR-200",
+          "price": 1550,
+          "stock_quantity": 23,
+          "active": true
+        },
+        {
+          "id": "prod-19-var-300",
+          "product_id": "prod-19",
+          "variant_name": "Atelier Vessel (300 g)",
+          "size": "300 g",
+          "sku": "SLR-BOR-300",
+          "price": 2200,
+          "stock_quantity": 13,
+          "active": true
+        }
+      ],
+      "images": [
+        {
+          "id": "prod-19-img-1",
+          "product_id": "prod-19",
+          "image_url": "/src/assets/images/solera_gourmand_citrus_1797888537401.jpg",
+          "alt_text": "Blood Orange & Rosemary handcrafted scented candle by SOLÉRA",
+          "display_order": 1,
+          "focal_point": "30% 55%"
+        },
+        {
+          "id": "prod-19-img-2",
+          "product_id": "prod-19",
+          "image_url": "/src/assets/images/solera_fresh_botanical_1797888537589.jpg",
+          "alt_text": "Blood Orange & Rosemary studio lifestyle view",
+          "display_order": 2,
+          "focal_point": "center"
+        }
+      ]
+    },
+    {
+      "id": "prod-20",
+      "category_id": "cat-seasonal",
+      "name": "Winter Hearth & Clove",
+      "slug": "winter-hearth-clove",
+      "short_description": "Warm cinnamon bark, dried clove bud, and cedar smoke.",
+      "description": "Cozy and enveloping for cool evenings. Crushed clove, pine needle, and toasted orange peel settle atop crackling birchwood and vanilla resin.",
+      "price": 1890,
+      "compare_at_price": 2150,
+      "fragrance_family": "Gourmand",
+      "top_notes": "Dried Orange, Pine Needle",
+      "middle_notes": "Clove Bud, Cinnamon Bark",
+      "base_notes": "Birch Smoke, Vanilla Resin",
+      "wax_type": "100% Natural Soy & Coconut Wax Blend",
+      "wick_type": "Unbleached Braided Cotton Wick",
+      "burn_time": "50–55 hrs",
+      "intensity": "Strong",
+      "moods": [
+        "Celebrate",
+        "Unwind",
+        "Relax"
+      ],
+      "occasion": [
+        "Evening"
+      ],
+      "featured": false,
+      "bestseller": false,
+      "active": true,
+      "seo_title": "Winter Hearth & Clove — SOLÉRA Luxury Scented Candle",
+      "seo_description": "Warm cinnamon bark, dried clove bud, and cedar smoke.",
+      "created_at": "2026-12-22T08:29:09.698Z",
+      "updated_at": "2026-12-22T08:29:09.698Z",
+      "collection_ids": [
+        "col-evening",
+        "col-calm"
+      ],
+      "variants": [
+        {
+          "id": "prod-20-var-100",
+          "product_id": "prod-20",
+          "variant_name": "Petite Votive (100 g)",
+          "size": "100 g",
+          "sku": "SLR-WHC-100",
+          "price": 1170,
+          "stock_quantity": 12,
+          "active": true
+        },
+        {
+          "id": "prod-20-var-200",
+          "product_id": "prod-20",
+          "variant_name": "Signature Jar (200 g)",
+          "size": "200 g",
+          "sku": "SLR-WHC-200",
+          "price": 1890,
+          "stock_quantity": 6,
+          "active": true
+        },
+        {
+          "id": "prod-20-var-300",
+          "product_id": "prod-20",
+          "variant_name": "Atelier Vessel (300 g)",
+          "size": "300 g",
+          "sku": "SLR-WHC-300",
+          "price": 2680,
+          "stock_quantity": 4,
+          "active": true
+        }
+      ],
+      "images": [
+        {
+          "id": "prod-20-img-1",
+          "product_id": "prod-20",
+          "image_url": "/src/assets/images/solera_woody_candle_1797888535756.jpg",
+          "alt_text": "Winter Hearth & Clove handcrafted scented candle by SOLÉRA",
+          "display_order": 1,
+          "focal_point": "55% 35%"
+        },
+        {
+          "id": "prod-20-img-2",
+          "product_id": "prod-20",
+          "image_url": "/src/assets/images/solera_gourmand_citrus_1797888537401.jpg",
+          "alt_text": "Winter Hearth & Clove studio lifestyle view",
+          "display_order": 2,
+          "focal_point": "center"
+        }
+      ]
+    },
+    {
+      "id": "prod-21",
+      "category_id": "cat-floral",
+      "name": "Iris & White Suede",
+      "slug": "iris-white-suede",
+      "short_description": "Powdery Florentine iris grounded in supple suede.",
+      "description": "Quiet elegance in wax. Cool angelica seed and violet leaf reveal velvety orris root resting on warm white suede and clean ambrette musk.",
+      "price": 1950,
+      "compare_at_price": null,
+      "fragrance_family": "Floral",
+      "top_notes": "Angelica Seed, Violet Leaf",
+      "middle_notes": "Florentine Iris, Orris",
+      "base_notes": "White Suede, Ambrette",
+      "wax_type": "100% Natural Soy & Coconut Wax Blend",
+      "wick_type": "Unbleached Braided Cotton Wick",
+      "burn_time": "48–52 hrs",
+      "intensity": "Subtle",
+      "moods": [
+        "Romance",
+        "Relax",
+        "Focus"
+      ],
+      "occasion": [
+        "Afternoon",
+        "Evening"
+      ],
+      "featured": false,
+      "bestseller": false,
+      "active": true,
+      "seo_title": "Iris & White Suede — SOLÉRA Luxury Scented Candle",
+      "seo_description": "Powdery Florentine iris grounded in supple suede.",
+      "created_at": "2026-12-22T08:29:09.698Z",
+      "updated_at": "2026-12-22T08:29:09.698Z",
+      "collection_ids": [
+        "col-floral",
+        "col-calm"
+      ],
+      "variants": [
+        {
+          "id": "prod-21-var-100",
+          "product_id": "prod-21",
+          "variant_name": "Petite Votive (100 g)",
+          "size": "100 g",
+          "sku": "SLR-IWS-100",
+          "price": 1210,
+          "stock_quantity": 20,
+          "active": true
+        },
+        {
+          "id": "prod-21-var-200",
+          "product_id": "prod-21",
+          "variant_name": "Signature Jar (200 g)",
+          "size": "200 g",
+          "sku": "SLR-IWS-200",
+          "price": 1950,
+          "stock_quantity": 14,
+          "active": true
+        },
+        {
+          "id": "prod-21-var-300",
+          "product_id": "prod-21",
+          "variant_name": "Atelier Vessel (300 g)",
+          "size": "300 g",
+          "sku": "SLR-IWS-300",
+          "price": 2770,
+          "stock_quantity": 8,
+          "active": true
+        }
+      ],
+      "images": [
+        {
+          "id": "prod-21-img-1",
+          "product_id": "prod-21",
+          "image_url": "/src/assets/images/solera_floral_candle_1797888536832.jpg",
+          "alt_text": "Iris & White Suede handcrafted scented candle by SOLÉRA",
+          "display_order": 1,
+          "focal_point": "35% 45%"
+        },
+        {
+          "id": "prod-21-img-2",
+          "product_id": "prod-21",
+          "image_url": "/src/assets/images/solera_hero_editorial_1797888536382.jpg",
+          "alt_text": "Iris & White Suede studio lifestyle view",
+          "display_order": 2,
+          "focal_point": "center"
+        }
+      ]
+    },
+    {
+      "id": "prod-22",
+      "category_id": "cat-fresh",
+      "name": "Wild Fig Leaf & Cypress",
+      "slug": "wild-fig-leaf-cypress",
+      "short_description": "Snapped green fig branches under tall Mediterranean cypress.",
+      "description": "Crisp, leafy, and unmistakably botanical. Sap-rich fig leaf and tart green apple skin mingle with sunlit cypress needles and pale cedar.",
+      "price": 1690,
+      "compare_at_price": null,
+      "fragrance_family": "Fresh",
+      "top_notes": "Snapped Fig Leaf, Galbanum",
+      "middle_notes": "Green Apple, Cypress",
+      "base_notes": "Pale Cedar, Soft Musk",
+      "wax_type": "100% Natural Soy & Coconut Wax Blend",
+      "wick_type": "Unbleached Braided Cotton Wick",
+      "burn_time": "45–50 hrs",
+      "intensity": "Balanced",
+      "moods": [
+        "Refresh",
+        "Focus"
+      ],
+      "occasion": [
+        "Morning",
+        "Afternoon"
+      ],
+      "featured": false,
+      "bestseller": false,
+      "active": true,
+      "seo_title": "Wild Fig Leaf & Cypress — SOLÉRA Luxury Scented Candle",
+      "seo_description": "Snapped green fig branches under tall Mediterranean cypress.",
+      "created_at": "2026-12-22T08:29:09.698Z",
+      "updated_at": "2026-12-22T08:29:09.698Z",
+      "collection_ids": [
+        "col-botanical",
+        "col-everyday"
+      ],
+      "variants": [
+        {
+          "id": "prod-22-var-100",
+          "product_id": "prod-22",
+          "variant_name": "Petite Votive (100 g)",
+          "size": "100 g",
+          "sku": "SLR-WFC-100",
+          "price": 1050,
+          "stock_quantity": 24,
+          "active": true
+        },
+        {
+          "id": "prod-22-var-200",
+          "product_id": "prod-22",
+          "variant_name": "Signature Jar (200 g)",
+          "size": "200 g",
+          "sku": "SLR-WFC-200",
+          "price": 1690,
+          "stock_quantity": 18,
+          "active": true
+        },
+        {
+          "id": "prod-22-var-300",
+          "product_id": "prod-22",
+          "variant_name": "Atelier Vessel (300 g)",
+          "size": "300 g",
+          "sku": "SLR-WFC-300",
+          "price": 2400,
+          "stock_quantity": 10,
+          "active": true
+        }
+      ],
+      "images": [
+        {
+          "id": "prod-22-img-1",
+          "product_id": "prod-22",
+          "image_url": "/src/assets/images/solera_fresh_botanical_1797888537589.jpg",
+          "alt_text": "Wild Fig Leaf & Cypress handcrafted scented candle by SOLÉRA",
+          "display_order": 1,
+          "focal_point": "65% 50%"
+        },
+        {
+          "id": "prod-22-img-2",
+          "product_id": "prod-22",
+          "image_url": "/src/assets/images/solera_hero_editorial_1797888536382.jpg",
+          "alt_text": "Wild Fig Leaf & Cypress studio lifestyle view",
+          "display_order": 2,
+          "focal_point": "center"
+        }
+      ]
+    },
+    {
+      "id": "prod-23",
+      "category_id": "cat-gifts",
+      "name": "The Evening Duo Gift Set",
+      "slug": "the-evening-duo-gift-set",
+      "short_description": "Two 200 g candles: Smoked Cedar & Amber Vanilla Bean.",
+      "description": "Designed for housewarmings, anniversaries, and slow winter hosting. Presented in our signature warm ivory linen box with matching cotton-ribbon closure.",
+      "price": 3390,
+      "compare_at_price": 3640,
+      "fragrance_family": "Gift Sets",
+      "top_notes": "Cardamom & Blood Orange",
+      "middle_notes": "Atlas Cedar & Vanilla",
+      "base_notes": "Vetiver & Golden Amber",
+      "wax_type": "100% Natural Soy & Coconut Wax Blend",
+      "wick_type": "Unbleached Braided Cotton Wick",
+      "burn_time": "95–105 hrs combined",
+      "intensity": "Balanced",
+      "moods": [
+        "Celebrate",
+        "Romance",
+        "Unwind"
+      ],
+      "occasion": [
+        "Evening"
+      ],
+      "featured": false,
+      "bestseller": false,
+      "active": true,
+      "seo_title": "The Evening Duo Gift Set — SOLÉRA Luxury Scented Candle",
+      "seo_description": "Two 200 g candles: Smoked Cedar & Amber Vanilla Bean.",
+      "created_at": "2026-12-22T08:29:09.698Z",
+      "updated_at": "2026-12-22T08:29:09.698Z",
+      "collection_ids": [
+        "col-gifting",
+        "col-evening"
+      ],
+      "variants": [
+        {
+          "id": "prod-23-var-std",
+          "product_id": "prod-23",
+          "variant_name": "Signature Linen Box",
+          "size": "Gift Box",
+          "sku": "SLR-GFT2-BOX",
+          "price": 3390,
+          "stock_quantity": 12,
+          "active": true
+        },
+        {
+          "id": "prod-23-var-msg",
+          "product_id": "prod-23",
+          "variant_name": "Gift Box + Brass Trimmer",
+          "size": "Deluxe Set",
+          "sku": "SLR-GFT2-DLX",
+          "price": 4040,
+          "stock_quantity": 8,
+          "active": true
+        }
+      ],
+      "images": [
+        {
+          "id": "prod-23-img-1",
+          "product_id": "prod-23",
+          "image_url": "/src/assets/images/solera_gift_set_editorial_1797888537333.jpg",
+          "alt_text": "The Evening Duo Gift Set handcrafted scented candle by SOLÉRA",
+          "display_order": 1,
+          "focal_point": "40% 50%"
+        },
+        {
+          "id": "prod-23-img-2",
+          "product_id": "prod-23",
+          "image_url": "/src/assets/images/solera_woody_candle_1797888535756.jpg",
+          "alt_text": "The Evening Duo Gift Set studio lifestyle view",
+          "display_order": 2,
+          "focal_point": "center"
+        }
+      ]
+    },
+    {
+      "id": "prod-24",
+      "category_id": "cat-gifts",
+      "name": "The Botanical Trio Gift Set",
+      "slug": "the-botanical-trio-gift-set",
+      "short_description": "Eucalyptus Sage, White Tea Bamboo & Velvet Rose votives.",
+      "description": "An uplifting gifting trio celebrating fresh morning light and quiet blooms. Arrives gift-wrapped in textured ivory paper with a printed care card.",
+      "price": 2890,
+      "compare_at_price": 3250,
+      "fragrance_family": "Gift Sets",
+      "top_notes": "Eucalyptus, Tea & Pear",
+      "middle_notes": "Sage, Water Lily & Rose",
+      "base_notes": "Hinoki, Moss & Musk",
+      "wax_type": "100% Natural Soy & Coconut Wax Blend",
+      "wick_type": "Unbleached Braided Cotton Wick",
+      "burn_time": "72+ hrs combined",
+      "intensity": "Subtle",
+      "moods": [
+        "Refresh",
+        "Relax",
+        "Celebrate"
+      ],
+      "occasion": [
+        "Morning",
+        "Afternoon"
+      ],
+      "featured": false,
+      "bestseller": false,
+      "active": true,
+      "seo_title": "The Botanical Trio Gift Set — SOLÉRA Luxury Scented Candle",
+      "seo_description": "Eucalyptus Sage, White Tea Bamboo & Velvet Rose votives.",
+      "created_at": "2026-12-22T08:29:09.698Z",
+      "updated_at": "2026-12-22T08:29:09.698Z",
+      "collection_ids": [
+        "col-gifting",
+        "col-botanical"
+      ],
+      "variants": [
+        {
+          "id": "prod-24-var-std",
+          "product_id": "prod-24",
+          "variant_name": "Signature Linen Box",
+          "size": "Gift Box",
+          "sku": "SLR-GFT3-BOX",
+          "price": 2890,
+          "stock_quantity": 8,
+          "active": true
+        },
+        {
+          "id": "prod-24-var-msg",
+          "product_id": "prod-24",
+          "variant_name": "Gift Box + Brass Trimmer",
+          "size": "Deluxe Set",
+          "sku": "SLR-GFT3-DLX",
+          "price": 3540,
+          "stock_quantity": 4,
+          "active": true
+        }
+      ],
+      "images": [
+        {
+          "id": "prod-24-img-1",
+          "product_id": "prod-24",
+          "image_url": "/src/assets/images/solera_gift_set_editorial_1797888537333.jpg",
+          "alt_text": "The Botanical Trio Gift Set handcrafted scented candle by SOLÉRA",
+          "display_order": 1,
+          "focal_point": "65% 45%"
+        },
+        {
+          "id": "prod-24-img-2",
+          "product_id": "prod-24",
+          "image_url": "/src/assets/images/solera_fresh_botanical_1797888537589.jpg",
+          "alt_text": "The Botanical Trio Gift Set studio lifestyle view",
+          "display_order": 2,
+          "focal_point": "center"
+        }
+      ]
+    }
+  ],
+  "addresses": [],
+  "carts": [],
+  "wishlists": [],
+  "orders": [],
+  "payments": [],
+  "coupons": [
+    {
+      "id": "cpn-solera10",
+      "code": "SOLERA10",
+      "discount_type": "percentage",
+      "discount_value": 10,
+      "minimum_order_value": 1500,
+      "maximum_discount": 600,
+      "usage_limit": 500,
+      "per_customer_limit": 2,
+      "used_count": 0,
+      "expires_at": null,
+      "active": true
+    },
+    {
+      "id": "cpn-welcome250",
+      "code": "WELCOME250",
+      "discount_type": "fixed",
+      "discount_value": 250,
+      "minimum_order_value": 1200,
+      "maximum_discount": null,
+      "usage_limit": 500,
+      "per_customer_limit": 1,
+      "used_count": 0,
+      "expires_at": null,
+      "active": true
+    },
+    {
+      "id": "cpn-ritual500",
+      "code": "RITUAL500",
+      "discount_type": "fixed",
+      "discount_value": 500,
+      "minimum_order_value": 3500,
+      "maximum_discount": null,
+      "usage_limit": 200,
+      "per_customer_limit": 1,
+      "used_count": 0,
+      "expires_at": null,
+      "active": true
+    }
+  ],
+  "coupon_redemptions": [],
+  "reviews": [
+    {
+      "id": "rev-sample-1",
+      "product_id": "prod-01",
+      "user_id": null,
+      "author_name": "Studio Tasting Note (Sample)",
+      "order_item_id": null,
+      "rating": 5,
+      "review_text": "Soft, realistic rose petals without excess sweetness. Leaves a gentle lingering warmth in a medium living room within twenty minutes.",
+      "verified_purchase": false,
+      "is_sample": true,
+      "approved": true,
+      "created_at": "2026-12-22T08:29:09.698Z"
+    },
+    {
+      "id": "rev-sample-2",
+      "product_id": "prod-02",
+      "user_id": null,
+      "author_name": "Studio Tasting Note (Sample)",
+      "order_item_id": null,
+      "rating": 5,
+      "review_text": "Clean burning smoked cedar with dry cardamom warmth. Pairs effortlessly with quiet evenings and architectural spaces.",
+      "verified_purchase": false,
+      "is_sample": true,
+      "approved": true,
+      "created_at": "2026-12-22T08:29:09.698Z"
+    },
+    {
+      "id": "rev-sample-3",
+      "product_id": "prod-03",
+      "user_id": null,
+      "author_name": "Studio Tasting Note (Sample)",
+      "order_item_id": null,
+      "rating": 4,
+      "review_text": "Crisp eucalyptus and sage ideal for resetting a workspace or kitchen after cooking.",
+      "verified_purchase": false,
+      "is_sample": true,
+      "approved": true,
+      "created_at": "2026-12-22T08:29:09.698Z"
+    },
+    {
+      "id": "rev-sample-4",
+      "product_id": "prod-04",
+      "user_id": null,
+      "author_name": "Studio Tasting Note (Sample)",
+      "order_item_id": null,
+      "rating": 5,
+      "review_text": "Balanced golden vanilla softened by citrus zest and amber resin — warm rather than sugary.",
+      "verified_purchase": false,
+      "is_sample": true,
+      "approved": true,
+      "created_at": "2026-12-22T08:29:09.698Z"
+    },
+    {
+      "id": "rev-sample-5",
+      "product_id": "prod-05",
+      "user_id": null,
+      "author_name": "Studio Tasting Note (Sample)",
+      "order_item_id": null,
+      "rating": 5,
+      "review_text": "Heirloom linen packaging and a balanced trio of scents for effortless gifting.",
+      "verified_purchase": false,
+      "is_sample": true,
+      "approved": true,
+      "created_at": "2026-12-22T08:29:09.698Z"
+    }
+  ],
+  "scent_quiz_results": [],
+  "newsletter_subscribers": [],
+  "password_resets": [],
+  "settings": {
+    "announcement_text": "A little warmth, delivered to your doorstep. Complimentary shipping on orders over ₹1,999.",
+    "hero_heading": "Light the moment. Feel the difference.",
+    "hero_subheading": "Hand-poured soy and coconut wax candles composed with fine botanical oils to elevate quiet everyday rituals.",
+    "hero_image": "/src/assets/images/solera_hero_editorial_1797888536382.jpg",
+    "free_shipping_threshold": 1999,
+    "shipping_fee": 149,
+    "tax_rate_percent": 12,
+    "cod_enabled": true,
+    "razorpay_test_mode": true,
+    "gallery_images": [
+      {
+        "url": "/src/assets/images/solera_hero_editorial_1797888536382.jpg",
+        "caption": "Morning light across honed travertine",
+        "link": "/collections/the-everyday-ritual"
+      },
+      {
+        "url": "/src/assets/images/solera_floral_candle_1797888536832.jpg",
+        "caption": "Velvet Rose & Peony",
+        "link": "/product/velvet-rose-peony"
+      },
+      {
+        "url": "/src/assets/images/solera_woody_candle_1797888535756.jpg",
+        "caption": "Smoked Cedar & Vetiver",
+        "link": "/product/smoked-cedar-vetiver"
+      },
+      {
+        "url": "/src/assets/images/solera_fresh_botanical_1797888537589.jpg",
+        "caption": "Eucalyptus & Crushed Sage",
+        "link": "/product/eucalyptus-crushed-sage"
+      },
+      {
+        "url": "/src/assets/images/solera_gourmand_citrus_1797888537401.jpg",
+        "caption": "Amber Vanilla Bean",
+        "link": "/product/amber-vanilla-bean"
+      },
+      {
+        "url": "/src/assets/images/solera_gift_set_editorial_1797888537333.jpg",
+        "caption": "The Discovery Coffret",
+        "link": "/product/the-discovery-coffret"
+      }
+    ]
+  }
+}
